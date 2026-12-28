@@ -1,0 +1,400 @@
+{
+  "about": "Instagram and LinkedIn accounts found by searching the web club by club (biggest clubs first) and opened to confirm each belongs to the UIUC club. Hand-checked, so they win over data/social-links.json. Accounts in toConfirm were found by search but not yet opened, so the seed doesn't use them yet.",
+  "checkedThrough": 250,
+  "batches": [
+    "2026-11-16: clubs 1-50 by OneIllinois member count",
+    "2026-11-16: clubs 51-100; Instagram began requiring a login before the last accounts could be opened, so those wait in toConfirm",
+    "2026-11-17: the 7 accounts held back from batch 2 were opened and confirmed",
+    "2026-11-17: clubs 101-150 (plus Fencing Illini from batch 2)",
+    "2026-11-17: clubs 151-200",
+    "2026-11-17: LinkedIn pages for career clubs whose page name and location match the UIUC club (LinkedIn needs a login, so pages can't be opened)",
+    "2026-11-28: clubs 201-250, searched on Instagram itself; an account counts only when its name or bio identifies the UIUC club (22 of 50 found), plus Girls Next Door and Delta Upsilon found along the way"
+  ],
+  "links": {
+    "35461": {
+      "name": "ActGreen",
+      "instagram": "https://www.instagram.com/actgreenuiuc/"
+    },
+    "35486": {
+      "name": "Alpha Gamma Delta",
+      "instagram": "https://www.instagram.com/illinoisalphagam/"
+    },
+    "35495": {
+      "name": "Alpha Phi Omega",
+      "instagram": "https://www.instagram.com/apo_uiuc/"
+    },
+    "35497": {
+      "name": "Alpha Psi Lambda",
+      "instagram": "https://www.instagram.com/apsi_uiuc/"
+    },
+    "35507": {
+      "name": "American Cancer Society On Campus",
+      "instagram": "https://www.instagram.com/acsuiuc/"
+    },
+    "35508": {
+      "name": "American Chemical Society",
+      "instagram": "https://www.instagram.com/illinois_acs/"
+    },
+    "35510": {
+      "name": "American Concrete Institute",
+      "linkedin": "https://www.linkedin.com/in/aci-student-chapter-uiuc-33116772/"
+    },
+    "35512": {
+      "name": "American Institute of Aeronautics and Astronautics Student Branch",
+      "instagram": "https://www.instagram.com/uiuc_aiaa/"
+    },
+    "35514": {
+      "name": "American Institute of Chemical Engineers",
+      "instagram": "https://www.instagram.com/illinois.aiche/",
+      "linkedin": "https://www.linkedin.com/company/illinois-aiche/"
+    },
+    "35519": {
+      "name": "American Nuclear Society, University of Illinois Student Section",
+      "instagram": "https://www.instagram.com/ans_illinois/"
+    },
+    "35522": {
+      "name": "American Society for Biochemistry and Molecular Biology Student Chapter at UIUC",
+      "instagram": "https://www.instagram.com/asbmb_uiuc/"
+    },
+    "35558": {
+      "name": "Bangladeshi Students Association",
+      "instagram": "https://www.instagram.com/bsaatuiuc/"
+    },
+    "35563": {
+      "name": "Beekeeping Club at UIUC",
+      "instagram": "https://www.instagram.com/beesatuiuc/"
+    },
+    "35574": {
+      "name": "Black Business Network",
+      "instagram": "https://www.instagram.com/bbnuiuc/"
+    },
+    "35594": {
+      "name": "Cancer Center at Illinois Student Organization",
+      "instagram": "https://www.instagram.com/ccil_so/"
+    },
+    "35605": {
+      "name": "Cheese Club At UIUC",
+      "instagram": "https://www.instagram.com/uiuccheeseclub/"
+    },
+    "35622": {
+      "name": "Club Pickleball at the University of Illinois",
+      "instagram": "https://www.instagram.com/illinoispickleball/"
+    },
+    "35633": {
+      "name": "Competitive Super Smash Bros. Club",
+      "instagram": "https://www.instagram.com/uiucsmash/"
+    },
+    "35641": {
+      "name": "Cosmetic Chemistry Club",
+      "instagram": "https://www.instagram.com/cccillinois/"
+    },
+    "35644": {
+      "name": "Creative Writing Club",
+      "instagram": "https://www.instagram.com/creativewritingclubuiuc/"
+    },
+    "35651": {
+      "name": "Cru",
+      "instagram": "https://www.instagram.com/uicru/"
+    },
+    "35669": {
+      "name": "Delta Upsilon",
+      "instagram": "https://www.instagram.com/duuiuc/"
+    },
+    "35699": {
+      "name": "Electronic Music Club",
+      "instagram": "https://www.instagram.com/uiucemc/"
+    },
+    "35706": {
+      "name": "Engineers in Action Bridge Program",
+      "linkedin": "https://www.linkedin.com/company/uiucbridges/"
+    },
+    "35707": {
+      "name": "Engineers Without Borders, UIUC Chapter",
+      "instagram": "https://www.instagram.com/ewb.uiuc/",
+      "linkedin": "https://www.linkedin.com/in/uiuc-chapter-engineers-without-borders-0b88551a5/"
+    },
+    "35721": {
+      "name": "Fencing Illini",
+      "instagram": "https://www.instagram.com/fencingillini/"
+    },
+    "35728": {
+      "name": "Floor Lovers Illinois",
+      "instagram": "https://www.instagram.com/fli.uiuc/"
+    },
+    "35745": {
+      "name": "Gender and Women's Studies RSO",
+      "instagram": "https://www.instagram.com/gwsclubuiuc/"
+    },
+    "35754": {
+      "name": "Girls Next Door A Cappella",
+      "instagram": "https://www.instagram.com/uiucgnd/"
+    },
+    "35756": {
+      "name": "Global Medical Training",
+      "instagram": "https://www.instagram.com/gmtillinois/"
+    },
+    "35793": {
+      "name": "Hip-Notic Dance Team",
+      "instagram": "https://www.instagram.com/hipnoticdanceteam/"
+    },
+    "35797": {
+      "name": "Hive Society Improv",
+      "instagram": "https://www.instagram.com/hivesocietyimprov/"
+    },
+    "35805": {
+      "name": "Human Resources and Psychology Organization",
+      "instagram": "https://www.instagram.com/hrpoillinois/"
+    },
+    "35833": {
+      "name": "Illini Disc Golf Club",
+      "instagram": "https://www.instagram.com/illini_dgc/"
+    },
+    "35837": {
+      "name": "Illini Esports",
+      "instagram": "https://www.instagram.com/illiniesports/"
+    },
+    "35843": {
+      "name": "Illini Hockey Club",
+      "instagram": "https://www.instagram.com/illini.hockey/"
+    },
+    "35848": {
+      "name": "Illini Kennel Club",
+      "instagram": "https://www.instagram.com/illinikennelclub/"
+    },
+    "35855": {
+      "name": "Illini Motorcycle Club",
+      "instagram": "https://www.instagram.com/illini_motorcycle_club/"
+    },
+    "35856": {
+      "name": "Illini N Motion Dance Team",
+      "instagram": "https://www.instagram.com/illini.n.motion/"
+    },
+    "35869": {
+      "name": "Illini Speed",
+      "instagram": "https://www.instagram.com/illinispeed/"
+    },
+    "35881": {
+      "name": "Illini VEX Robotics",
+      "instagram": "https://www.instagram.com/illinivexrobotics/",
+      "linkedin": "https://www.linkedin.com/company/illini-vex-robotics/"
+    },
+    "35901": {
+      "name": "Illinois Education Association - Aspiring Educators",
+      "instagram": "https://www.instagram.com/uiuc_aspiringed/"
+    },
+    "35908": {
+      "name": "Illinois Men's Rugby",
+      "instagram": "https://www.instagram.com/illinoisrfc/"
+    },
+    "35913": {
+      "name": "Illinois Music Business Club",
+      "instagram": "https://www.instagram.com/uiuc.imbc/"
+    },
+    "35936": {
+      "name": "Illinois Undergraduate Moot Court Team",
+      "instagram": "https://www.instagram.com/illinoismootcourt/"
+    },
+    "35943": {
+      "name": "Illinois Women's Volleyball Club",
+      "instagram": "https://www.instagram.com/illinoisclubvolleyball/"
+    },
+    "35954": {
+      "name": "Institute of Industrial & Systems Engineers",
+      "instagram": "https://www.instagram.com/iiseuiuc/"
+    },
+    "35957": {
+      "name": "Intercollegiate IllinoiSkating",
+      "instagram": "https://www.instagram.com/illinoisfigureskating/"
+    },
+    "36017": {
+      "name": "Lambda Theta Alpha Latin Sorority, Incorporated.",
+      "instagram": "https://www.instagram.com/lta_betaphi/"
+    },
+    "36031": {
+      "name": "Letters of Love UIUC",
+      "instagram": "https://www.instagram.com/lettersoflove_uiuc/"
+    },
+    "36063": {
+      "name": "Minorities in Animal Sciences",
+      "instagram": "https://www.instagram.com/uiuc.mas/"
+    },
+    "36066": {
+      "name": "Minority Association of Pre-Medical Students",
+      "instagram": "https://www.instagram.com/uiucmaps/"
+    },
+    "36073": {
+      "name": "Mu Epsilon Delta",
+      "instagram": "https://www.instagram.com/uiucmed/"
+    },
+    "36116": {
+      "name": "Omega Delta Phi Fraternity, Inc.",
+      "instagram": "https://www.instagram.com/illiknights/"
+    },
+    "36122": {
+      "name": "Outdoor Adventure Club",
+      "instagram": "https://www.instagram.com/illinoisoac/"
+    },
+    "36135": {
+      "name": "Phi Alpha Theta",
+      "instagram": "https://www.instagram.com/uiuc_pat/"
+    },
+    "36147": {
+      "name": "Philosophy Club",
+      "instagram": "https://www.instagram.com/uiucphilclub/"
+    },
+    "36150": {
+      "name": "Physics Society / Society of Physics Students",
+      "instagram": "https://www.instagram.com/uiuc_sps/"
+    },
+    "36158": {
+      "name": "Planned Parenthood Generation Action",
+      "instagram": "https://www.instagram.com/ppgauiuc/"
+    },
+    "36168": {
+      "name": "Pre-Dental Club",
+      "instagram": "https://www.instagram.com/uiucpdc/"
+    },
+    "36170": {
+      "name": "Pre-Health Latino Undergraduate Society",
+      "instagram": "https://www.instagram.com/uiucplus/"
+    },
+    "36173": {
+      "name": "Pre-Optometry Club",
+      "instagram": "https://www.instagram.com/illinipreoptometryclub/"
+    },
+    "36175": {
+      "name": "Pre-Physical Therapy Club",
+      "instagram": "https://www.instagram.com/uiuc_prept/"
+    },
+    "36176": {
+      "name": "Pre-Physician Assistant Club",
+      "instagram": "https://www.instagram.com/uiucprepa/"
+    },
+    "36194": {
+      "name": "Raas Mania",
+      "instagram": "https://www.instagram.com/uiucmania/"
+    },
+    "36224": {
+      "name": "Sigma Lambda Gamma National Sorority Inc. Delta Chapter",
+      "instagram": "https://www.instagram.com/uiuc.gammas/"
+    },
+    "36226": {
+      "name": "Sigma Phi Epsilon",
+      "instagram": "https://www.instagram.com/sigepillinois/"
+    },
+    "36233": {
+      "name": "Society for Engineering Mechanics",
+      "instagram": "https://www.instagram.com/sem.uiuc/"
+    },
+    "36239": {
+      "name": "Society of Asian Scientists and Engineers",
+      "instagram": "https://www.instagram.com/sase_uiuc/",
+      "linkedin": "https://www.linkedin.com/company/society-of-asian-scientists-and-engineers-sase-university-of-illinois-at-urbana-champaign/"
+    },
+    "36254": {
+      "name": "Squirrel and Bird Watching Club",
+      "instagram": "https://www.instagram.com/uiuc.squirrel.watching/"
+    },
+    "36270": {
+      "name": "Student Dietetic Association",
+      "instagram": "https://www.instagram.com/uiuc_sda/"
+    },
+    "36289": {
+      "name": "Tau Beta Pi Engineering Honor Society",
+      "instagram": "https://www.instagram.com/tbp_uiuc/",
+      "linkedin": "https://www.linkedin.com/company/tau-beta-pi-illinois-alpha/"
+    },
+    "36296": {
+      "name": "TEDxUIUC",
+      "instagram": "https://www.instagram.com/tedxuiuc/"
+    },
+    "36305": {
+      "name": "The Financial Planning Club at Illinois",
+      "instagram": "https://www.instagram.com/fpcillinois/"
+    },
+    "36306": {
+      "name": "The Hemp Club",
+      "instagram": "https://www.instagram.com/uiucthehempclub/"
+    },
+    "36311": {
+      "name": "The Illinois Student Undergraduate Research Journal",
+      "instagram": "https://www.instagram.com/ilsurj/"
+    },
+    "36334": {
+      "name": "Track and Field Club",
+      "instagram": "https://www.instagram.com/illinitrackclub/"
+    },
+    "36337": {
+      "name": "Triangle Fraternity",
+      "instagram": "https://www.instagram.com/uiuctriangle/"
+    },
+    "36350": {
+      "name": "Undergraduate Psychology Association",
+      "instagram": "https://www.instagram.com/upa.uiuc/"
+    },
+    "36360": {
+      "name": "Venture Capital Association",
+      "instagram": "https://www.instagram.com/illinivca/"
+    },
+    "36362": {
+      "name": "Video Game Music Club",
+      "instagram": "https://www.instagram.com/videogamemusicclub/"
+    },
+    "36367": {
+      "name": "Volunteer Illini Projects",
+      "instagram": "https://www.instagram.com/volunteerilliniprojects/"
+    },
+    "36376": {
+      "name": "Women in Civil and Environmental Engineering",
+      "instagram": "https://www.instagram.com/illinois_wcee/"
+    },
+    "36379": {
+      "name": "Women in Mechanical Science and Engineering",
+      "instagram": "https://www.instagram.com/wim_uiuc/"
+    },
+    "36394": {
+      "name": "Young Democratic Socialists of America",
+      "instagram": "https://www.instagram.com/uiucydsa/"
+    },
+    "36440": {
+      "name": "Calisthenics Club",
+      "instagram": "https://www.instagram.com/uiucxcalisthenics/"
+    },
+    "36608": {
+      "name": "The Cooking Collective",
+      "instagram": "https://www.instagram.com/cookingcollectiveuiuc/"
+    },
+    "36612": {
+      "name": "Film Score Orchestra (FSO)",
+      "instagram": "https://www.instagram.com/fso.uiuc/"
+    },
+    "36621": {
+      "name": "Structural Engineers Association of Illinois Student Chapter (SEAOI)",
+      "instagram": "https://www.instagram.com/seaoi.uiuc/"
+    },
+    "36623": {
+      "name": "Circular Fashion Expo (CFE)",
+      "instagram": "https://www.instagram.com/circularfashionexpo/"
+    },
+    "36637": {
+      "name": "Sociology Student Organization (SSO)",
+      "instagram": "https://www.instagram.com/sso_uiuc/"
+    },
+    "36643": {
+      "name": "Sharing Smiles with Hospice Patients",
+      "instagram": "https://www.instagram.com/sharing_smiles_uiuc/"
+    },
+    "36649": {
+      "name": "Alzheimer's Disease and Dementia Alliance",
+      "instagram": "https://www.instagram.com/adda_uiuc/"
+    },
+    "36732": {
+      "name": "Illini Run Club",
+      "instagram": "https://www.instagram.com/illinirunclub/"
+    },
+    "36791": {
+      "name": "Muay Thai Club at Illinois",
+      "instagram": "https://www.instagram.com/uiuc_muay_thai/"
+    }
+  }
+}

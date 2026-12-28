@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+node_modules/
+dist/
+.env
+xcuserdata/
+DerivedData/
+__pycache__/
+.venv/
+
+# Vercel project link (made by `vercel deploy`; specific to this computer)
+.vercel/
+
+# Simulated-user (Playwright) output
+e2e-screenshots/
+playwright-report/
+test-results/
+
+# Environment files (secrets)
+.env
+.env.*
+# The template that lists which values .env needs (no secrets in it)
+!.env.example

@@ -1,0 +1,5419 @@
+{
+  "about": "Each club's time commitment and whether it suits beginners, estimated by Claude from the club's OneIllinois description and category (no source lists them). Keyed by OneIllinois id; the name is only there to make the file easy to read and correct. The 20 hand-checked clubs keep their own values in src/data/rsos.ts.",
+  "rubric": {
+    "casual": "Just exploring: drop in when you like; mostly social, cultural, or occasional events.",
+    "moderate": "Regularly involved: weekly meetings or ongoing roles; most professional, service, and interest clubs.",
+    "serious": "Highly committed: several sessions a week or a competition season; design teams, competitive sports and performance teams, publications with deadlines.",
+    "beginner": "true if someone with no experience can join and take part; false when joining takes a tryout or audition, or the club asks for prior experience."
+  },
+  "batches": [
+    "2026-11-27: clubs 1-100 by OneIllinois member count",
+    "2026-11-27: clubs 101-200 by OneIllinois member count",
+    "2026-11-27: clubs 201-300 by OneIllinois member count",
+    "2026-11-27: clubs 301-400 by OneIllinois member count",
+    "2026-11-27: clubs 401-500 by OneIllinois member count",
+    "2026-11-27: clubs 501-600 by OneIllinois member count",
+    "2026-11-27: clubs 601-700 by OneIllinois member count",
+    "2026-11-27: clubs 701-800 by OneIllinois member count",
+    "2026-11-27: clubs 801-900 by OneIllinois member count",
+    "2026-11-27: clubs 901-1000 by OneIllinois member count",
+    "2026-11-27: clubs 1001-1079 by OneIllinois member count"
+  ],
+  "traits": {
+    "35605": {
+      "name": "Cheese Club At UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35860": {
+      "name": "Illini Student Athletic Board",
+      "time": "casual",
+      "beginner": true
+    },
+    "35953": {
+      "name": "Institute of Electrical and Electronics Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35707": {
+      "name": "Engineers Without Borders, UIUC Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36198": {
+      "name": "Recreational Volleyball",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36053": {
+      "name": "MEDLIFE UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36334": {
+      "name": "Track and Field Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36777": {
+      "name": "IlliniReads",
+      "time": "casual",
+      "beginner": true
+    },
+    "36031": {
+      "name": "Letters of Love UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35514": {
+      "name": "American Institute of Chemical Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36830": {
+      "name": "Exploration Robotics at University of Illinois",
+      "time": "serious",
+      "beginner": true
+    },
+    "35641": {
+      "name": "Cosmetic Chemistry Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36732": {
+      "name": "Illini Run Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35672": {
+      "name": "Design Build Fly",
+      "time": "serious",
+      "beginner": true
+    },
+    "36973": {
+      "name": "Program for Animal Welfare Through Service at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35649": {
+      "name": "Cross Country Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36375": {
+      "name": "Women in Chemical Sciences",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36376": {
+      "name": "Women in Civil and Environmental Engineering",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36307": {
+      "name": "The Technology and Management Student Organization",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36254": {
+      "name": "Squirrel and Bird Watching Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35521": {
+      "name": "American Sign Language & Deaf Culture Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36643": {
+      "name": "Sharing Smiles with Hospice Patients",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36864": {
+      "name": "Green Streets",
+      "time": "casual",
+      "beginner": true
+    },
+    "36820": {
+      "name": "Electric Propulsion Initiative",
+      "time": "serious",
+      "beginner": true
+    },
+    "36549": {
+      "name": "Society for Industrial and Applied Mathematics",
+      "time": "casual",
+      "beginner": true
+    },
+    "35517": {
+      "name": "American Medical Student Association Pre-Med",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36351": {
+      "name": "UNICEF at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36367": {
+      "name": "Volunteer Illini Projects",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36621": {
+      "name": "Structural Engineers Association of Illinois Student Chapter (SEAOI)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36000": {
+      "name": "Kinesiology Student Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35889": {
+      "name": "IlliniFurs",
+      "time": "casual",
+      "beginner": true
+    },
+    "35518": {
+      "name": "American Medical Women's Association at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35840": {
+      "name": "Illini Film and Video",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36259": {
+      "name": "Stitching Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "36150": {
+      "name": "Physics Society / Society of Physics Students",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36768": {
+      "name": "Financial Engineering Club",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35531": {
+      "name": "Illini Archery Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35823": {
+      "name": "Illini Brazilian Jiu Jitsu Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36971": {
+      "name": "Neuro and Nature Alliance",
+      "time": "casual",
+      "beginner": true
+    },
+    "35881": {
+      "name": "Illini VEX Robotics",
+      "time": "serious",
+      "beginner": true
+    },
+    "36029": {
+      "name": "Lego Club at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36803": {
+      "name": "Illinois Personal Wealth Management Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36038": {
+      "name": "Love + Flour Baking Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36350": {
+      "name": "Undergraduate Psychology Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35461": {
+      "name": "ActGreen",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35690": {
+      "name": "Eco Illini Supermileage",
+      "time": "serious",
+      "beginner": true
+    },
+    "35872": {
+      "name": "Illini Students for Reproductive Justice",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36672": {
+      "name": "Concrete Canoe at UIUC",
+      "time": "serious",
+      "beginner": true
+    },
+    "35473": {
+      "name": "Airsoft at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "35644": {
+      "name": "Creative Writing Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36756": {
+      "name": "IMPACT Medical Solutions",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35516": {
+      "name": "American Marketing Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35529": {
+      "name": "Arab American Association of Engineers and Architects",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36178": {
+      "name": "Pre-Vet Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35564": {
+      "name": "Bengali Students Organization (UIUC) - Abol Tabol",
+      "time": "casual",
+      "beginner": true
+    },
+    "35759": {
+      "name": "Go Club @ UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36836": {
+      "name": "Agentic AI @ UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35821": {
+      "name": "Illini Books to Prisoners",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35951": {
+      "name": "Inline Insomniacs",
+      "time": "casual",
+      "beginner": true
+    },
+    "36410": {
+      "name": "Amateur Artists of Illustration",
+      "time": "casual",
+      "beginner": true
+    },
+    "35706": {
+      "name": "Engineers in Action Bridge Program",
+      "time": "serious",
+      "beginner": true
+    },
+    "35741": {
+      "name": "Game Night",
+      "time": "casual",
+      "beginner": true
+    },
+    "35954": {
+      "name": "Institute of Industrial & Systems Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36849": {
+      "name": "Construction Management Association of America",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35508": {
+      "name": "American Chemical Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35519": {
+      "name": "American Nuclear Society, University of Illinois Student Section",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35848": {
+      "name": "Illini Kennel Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36440": {
+      "name": "Calisthenics Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37008": {
+      "name": "The Mosaica Society",
+      "time": "casual",
+      "beginner": true
+    },
+    "36172": {
+      "name": "Pre-Occupational Therapy Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35498": {
+      "name": "Alpha Rho Chi",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36649": {
+      "name": "Alzheimer's Disease and Dementia Alliance",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35980": {
+      "name": "Japanese Animation Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35800": {
+      "name": "Horticulture Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36219": {
+      "name": "Sigma Alpha Professional Agricultural Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "35837": {
+      "name": "Illini Esports",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36056": {
+      "name": "Mexican Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35520": {
+      "name": "American Red Cross Club at the University of Illinois at Urbana Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36791": {
+      "name": "Muay Thai Club at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35464": {
+      "name": "Actually Neurodivergent",
+      "time": "casual",
+      "beginner": true
+    },
+    "35512": {
+      "name": "American Institute of Aeronautics and Astronautics Student Branch",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36553": {
+      "name": "Sports Analytics Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36608": {
+      "name": "The Cooking Collective",
+      "time": "casual",
+      "beginner": true
+    },
+    "36362": {
+      "name": "Video Game Music Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35746": {
+      "name": "GeoClub",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36079": {
+      "name": "NAMI on Campus UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36276": {
+      "name": "Students for Environmental Concerns",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35522": {
+      "name": "American Society for Biochemistry and Molecular Biology Student Chapter at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35597": {
+      "name": "Catholic Illini Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35592": {
+      "name": "Campus Sanskrit Network",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35805": {
+      "name": "Human Resources and Psychology Organization",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36239": {
+      "name": "Society of Asian Scientists and Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35686": {
+      "name": "East African Community Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36764": {
+      "name": "Illini Business Forum",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36176": {
+      "name": "Pre-Physician Assistant Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35721": {
+      "name": "Fencing Illini",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36737": {
+      "name": "Partners for Pitties",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36036": {
+      "name": "Linguistics Student Organization",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36294": {
+      "name": "Tea & Company",
+      "time": "casual",
+      "beginner": true
+    },
+    "37031": {
+      "name": "Illini Strategy and Statistics Society",
+      "time": "casual",
+      "beginner": true
+    },
+    "36884": {
+      "name": "Personal Finance Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36701": {
+      "name": "Illini Women in Economics, Econometrics & Statistics",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36588": {
+      "name": "Illini Crusaders",
+      "time": "casual",
+      "beginner": true
+    },
+    "36147": {
+      "name": "Philosophy Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35699": {
+      "name": "Electronic Music Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36122": {
+      "name": "Outdoor Adventure Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35817": {
+      "name": "Illini Bass Fishing Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36114": {
+      "name": "Off-Road Illini",
+      "time": "serious",
+      "beginner": true
+    },
+    "35931": {
+      "name": "Illinois Student Organization of Meteorology",
+      "time": "casual",
+      "beginner": true
+    },
+    "35719": {
+      "name": "FarmHouse Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36700": {
+      "name": "Animal Welfare Club - Undergraduate Chapter",
+      "time": "casual",
+      "beginner": true
+    },
+    "35752": {
+      "name": "Girl Gains at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35791": {
+      "name": "Hindu YUVA UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36135": {
+      "name": "Phi Alpha Theta",
+      "time": "casual",
+      "beginner": false
+    },
+    "36297": {
+      "name": "The American Chemical Society East Central Illinois Women Chemists Committee",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35901": {
+      "name": "Illinois Education Association - Aspiring Educators",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35523": {
+      "name": "American Society of Agricultural and Biological Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35828": {
+      "name": "Illini Cubers",
+      "time": "casual",
+      "beginner": true
+    },
+    "36175": {
+      "name": "Pre-Physical Therapy Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35469": {
+      "name": "African Students Organization",
+      "time": "casual",
+      "beginner": true
+    },
+    "35739": {
+      "name": "Future Health Care Executives",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36230": {
+      "name": "SKY Meditation at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36692": {
+      "name": "makesmewanna art collective",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36168": {
+      "name": "Pre-Dental Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36790": {
+      "name": "Club Insecta",
+      "time": "casual",
+      "beginner": true
+    },
+    "35709": {
+      "name": "English Student Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36885": {
+      "name": "Exploratory Students Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35594": {
+      "name": "Cancer Center at Illinois Student Organization",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36323": {
+      "name": "Kingfisher Medievalist Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35855": {
+      "name": "Illini Motorcycle Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35651": {
+      "name": "Cru",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36513": {
+      "name": "Nepali Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36806": {
+      "name": "Phi Mu Alpha Sinfonia Fraternity",
+      "time": "serious",
+      "beginner": false
+    },
+    "35563": {
+      "name": "Beekeeping Club at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35530": {
+      "name": "Arab Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35718": {
+      "name": "Falling Illini Skydiving",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35851": {
+      "name": "Illini Math Tournament at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35687": {
+      "name": "Eastern European Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35839": {
+      "name": "Illini Fighting Hunger",
+      "time": "casual",
+      "beginner": true
+    },
+    "36664": {
+      "name": "Heart of Kindness UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36863": {
+      "name": "Hispanics Far From Home",
+      "time": "casual",
+      "beginner": true
+    },
+    "35918": {
+      "name": "Illinois Sailing",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35833": {
+      "name": "Illini Disc Golf Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35507": {
+      "name": "American Cancer Society On Campus",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36936": {
+      "name": "Leetcode Club UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35792": {
+      "name": "Hip-Hop Collective at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35633": {
+      "name": "Competitive Super Smash Bros. Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36027": {
+      "name": "Lebanese Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36349": {
+      "name": "Neuroscience Honors Society",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36417": {
+      "name": "Art Ed Student Organization",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36057": {
+      "name": "Mi Pueblo Spanish Conversation Groups",
+      "time": "casual",
+      "beginner": true
+    },
+    "36886": {
+      "name": "Catan Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35921": {
+      "name": "Illinois Ski and Snowboard Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35894": {
+      "name": "Illinois Club Baseball",
+      "time": "serious",
+      "beginner": false
+    },
+    "36066": {
+      "name": "Minority Association of Pre-Medical Students",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36082": {
+      "name": "National Association for the Advancement of Colored People",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35892": {
+      "name": "Illinois Biodiesel Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36306": {
+      "name": "The Hemp Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36327": {
+      "name": "The Wildlife Society, University of Illinois at Urbana-Champaign Student Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36972": {
+      "name": "Data Science Development Group",
+      "time": "serious",
+      "beginner": false
+    },
+    "35936": {
+      "name": "Illinois Undergraduate Moot Court Team",
+      "time": "serious",
+      "beginner": false
+    },
+    "36612": {
+      "name": "Film Score Orchestra (FSO)",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36679": {
+      "name": "Illini Autonomous Vehicles",
+      "time": "serious",
+      "beginner": true
+    },
+    "35856": {
+      "name": "Illini N Motion Dance Team",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36300": {
+      "name": "The Classics Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36379": {
+      "name": "Women in Mechanical Science and Engineering",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35628": {
+      "name": "College of Nursing at Urbana Urban Health Program",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35714": {
+      "name": "Euchre League",
+      "time": "casual",
+      "beginner": true
+    },
+    "36601": {
+      "name": "Empowering Minorities and Building Representation Across Civil and Environmental Engineering (EMBRACE)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36846": {
+      "name": "Future of Healthcare in America",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35969": {
+      "name": "International Water Resources Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35836": {
+      "name": "Illini Equestrians",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36170": {
+      "name": "Pre-Health Latino Undergraduate Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36305": {
+      "name": "The Financial Planning Club at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "36622": {
+      "name": "Global Engineering Brigade (GEB)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35869": {
+      "name": "Illini Speed",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36927": {
+      "name": "EMS and Emergency Medicine Club at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35548": {
+      "name": "Association of Food Technologists",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36943": {
+      "name": "Illini Ducks Unlimited",
+      "time": "casual",
+      "beginner": true
+    },
+    "36073": {
+      "name": "Mu Epsilon Delta",
+      "time": "serious",
+      "beginner": true
+    },
+    "36119": {
+      "name": "Orthodox Christian Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "36158": {
+      "name": "Planned Parenthood Generation Action",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36107": {
+      "name": "Numenor Foam Fighting",
+      "time": "casual",
+      "beginner": true
+    },
+    "36637": {
+      "name": "Sociology Student Organization (SSO)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36947": {
+      "name": "Rocky Horror UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36394": {
+      "name": "Young Democratic Socialists of America",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35879": {
+      "name": "Illini Urban Farmers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35810": {
+      "name": "IGNITE @UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36173": {
+      "name": "Pre-Optometry Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36152": {
+      "name": "Pi Kappa Phi",
+      "time": "serious",
+      "beginner": true
+    },
+    "36453": {
+      "name": "Chinese Theatre Group",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36374": {
+      "name": "Women In Architecture-UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35850": {
+      "name": "Illini Magic Society",
+      "time": "casual",
+      "beginner": true
+    },
+    "35595": {
+      "name": "Caring Companions Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36857": {
+      "name": "Epsilon Eta Epsilon",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36322": {
+      "name": "The Scholarly Reading Circle For Economics at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36389": {
+      "name": "Written Arts and Media Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35793": {
+      "name": "Hip-Notic Dance Team",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35550": {
+      "name": "Astrobiology Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36688": {
+      "name": "Illinois Recreational Baseball League",
+      "time": "casual",
+      "beginner": true
+    },
+    "35622": {
+      "name": "Club Pickleball at the University of Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "35632": {
+      "name": "Combat Robotics",
+      "time": "serious",
+      "beginner": true
+    },
+    "36770": {
+      "name": "American Society of the Heating, Refrigeration & Air-Conditioning Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36835": {
+      "name": "BridgeIllini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35882": {
+      "name": "Illini Waterski and Wakeboard Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35558": {
+      "name": "Bangladeshi Students Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35981": {
+      "name": "Japanese Student Association at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35982": {
+      "name": "Jasmine Field Orchestra",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35843": {
+      "name": "Illini Hockey Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36590": {
+      "name": "Jewelry Crafting Community",
+      "time": "casual",
+      "beginner": true
+    },
+    "36950": {
+      "name": "Pi Lambda Sigma",
+      "time": "serious",
+      "beginner": true
+    },
+    "36190": {
+      "name": "Pulse",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36561": {
+      "name": "Synton Amateur Radio Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36289": {
+      "name": "Tau Beta Pi Engineering Honor Society",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36200": {
+      "name": "Retrocomputing and Hardware at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "36360": {
+      "name": "Venture Capital Association",
+      "time": "serious",
+      "beginner": true
+    },
+    "36373": {
+      "name": "Women in Aerospace",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36264": {
+      "name": "Student Aircraft Builders",
+      "time": "serious",
+      "beginner": true
+    },
+    "36854": {
+      "name": "Illini Tamil Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35497": {
+      "name": "Alpha Psi Lambda",
+      "time": "serious",
+      "beginner": true
+    },
+    "35598": {
+      "name": "Central American Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35745": {
+      "name": "Gender and Women's Studies RSO",
+      "time": "casual",
+      "beginner": true
+    },
+    "35574": {
+      "name": "Black Business Network",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35891": {
+      "name": "Illinois Ballet Company",
+      "time": "serious",
+      "beginner": false
+    },
+    "36108": {
+      "name": "NutrImpact",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36121": {
+      "name": "Out in Science, Technology, Engineering and Mathematics",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35957": {
+      "name": "Intercollegiate IllinoiSkating",
+      "time": "serious",
+      "beginner": false
+    },
+    "36205": {
+      "name": "Rube Goldberg Society",
+      "time": "serious",
+      "beginner": true
+    },
+    "36210": {
+      "name": "Scandinavian Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35977": {
+      "name": "Italian Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36233": {
+      "name": "Society for Engineering Mechanics",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36270": {
+      "name": "Student Dietetic Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36848": {
+      "name": "Psicología, Avance, Sociedad, Oportunidades, y Servicio",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36296": {
+      "name": "TEDxUIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35908": {
+      "name": "Illinois Men's Rugby",
+      "time": "serious",
+      "beginner": true
+    },
+    "35797": {
+      "name": "Hive Society Improv",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35913": {
+      "name": "Illinois Music Business Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36685": {
+      "name": "Musical Medics",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36655": {
+      "name": "Psychology Survey Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36547": {
+      "name": "Social Justice Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36063": {
+      "name": "Minorities in Animal Sciences",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36337": {
+      "name": "Triangle Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36865": {
+      "name": "UpliftED",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36623": {
+      "name": "Circular Fashion Expo (CFE)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36411": {
+      "name": "American Fisheries Society, U of I Student Subunit",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36953": {
+      "name": "Barbells and Scalpels Fitness Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35760": {
+      "name": "Golden Apple - Illini",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36954": {
+      "name": "Illinois Vocaloid Research Group",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36986": {
+      "name": "Classic Literature Book Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36017": {
+      "name": "Lambda Theta Alpha Latin Sorority, Incorporated.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36311": {
+      "name": "The Illinois Student Undergraduate Research Journal",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36226": {
+      "name": "Sigma Phi Epsilon",
+      "time": "serious",
+      "beginner": true
+    },
+    "36336": {
+      "name": "Traveling Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35486": {
+      "name": "Alpha Gamma Delta",
+      "time": "serious",
+      "beginner": true
+    },
+    "35677": {
+      "name": "Deutschklub at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "36054": {
+      "name": "Menace Ultimate Frisbee",
+      "time": "serious",
+      "beginner": true
+    },
+    "36810": {
+      "name": "Psych Bites Undergraduate Psychology Journal",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36683": {
+      "name": "Remote Area Medical Chapter at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36208": {
+      "name": "Saudi Students Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36651": {
+      "name": "Pre-Health Psychology Association of UIUC (PPA)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37004": {
+      "name": "Matcha Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36505": {
+      "name": "Minorities in Agriculture, Natural Resources and Related Sciences",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36116": {
+      "name": "Omega Delta Phi Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36224": {
+      "name": "Sigma Lambda Gamma National Sorority Inc. Delta Chapter",
+      "time": "serious",
+      "beginner": true
+    },
+    "35511": {
+      "name": "American Constitution Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35694": {
+      "name": "Ecuadorian Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35880": {
+      "name": "Illini Veterans",
+      "time": "casual",
+      "beginner": true
+    },
+    "35728": {
+      "name": "Floor Lovers Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "36071": {
+      "name": "Mongolian Cultural Organization at the University of Illinois Urbana-Champaign",
+      "time": "casual",
+      "beginner": true
+    },
+    "36077": {
+      "name": "Muslim Students Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36154": {
+      "name": "Pi Rho Omega",
+      "time": "serious",
+      "beginner": true
+    },
+    "36521": {
+      "name": "Phi Iota Alpha Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36194": {
+      "name": "Raas Mania",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36677": {
+      "name": "Queer Wellness at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "36280": {
+      "name": "Students Organize for Syria",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36328": {
+      "name": "The Women's Network UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35495": {
+      "name": "Alpha Phi Omega",
+      "time": "serious",
+      "beginner": true
+    },
+    "35483": {
+      "name": "Alpha Epsilon Delta Pre-Health Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35885": {
+      "name": "Illini Women's Soccer Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "35697": {
+      "name": "Effective Altruism Chapter at University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36734": {
+      "name": "Global Empowerment for Women’s Medical Support",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36938": {
+      "name": "Arm Wrestling Club at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35629": {
+      "name": "College Republicans at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36850": {
+      "name": "Global Surgery Student Alliance at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36704": {
+      "name": "Global Review at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36035": {
+      "name": "LinguaMed",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36072": {
+      "name": "Montage Arts Journal",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36085": {
+      "name": "National Band Association, UIUC Collegiate Chapter",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36157": {
+      "name": "Pizza.fm",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36046": {
+      "name": "MannMukti",
+      "time": "casual",
+      "beginner": true
+    },
+    "35941": {
+      "name": "Illinois Women's Rowing Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36745": {
+      "name": "The Latine Social Work Organization",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35480": {
+      "name": "Alpha Chi Sigma",
+      "time": "serious",
+      "beginner": true
+    },
+    "35579": {
+      "name": "Black Queer Collective at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36444": {
+      "name": "Chabad Jewish Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35475": {
+      "name": "Albanian Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35494": {
+      "name": "Alpha Phi Gamma National Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36702": {
+      "name": "Double Helix Digest",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35922": {
+      "name": "Illinois Solar Decathlon",
+      "time": "serious",
+      "beginner": true
+    },
+    "36352": {
+      "name": "UniPlace Community Service",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36067": {
+      "name": "Minority Business Students Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35875": {
+      "name": "Illini Table Tennis Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35784": {
+      "name": "Health of The Homeless",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36145": {
+      "name": "Phi Sigma Rho Engineering Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "36207": {
+      "name": "Russian Speaking Organization",
+      "time": "casual",
+      "beginner": true
+    },
+    "36599": {
+      "name": "Puerto Rican Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36606": {
+      "name": "Re: verie",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36619": {
+      "name": "Thai Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36316": {
+      "name": "The National Society of Pershing Rifles",
+      "time": "serious",
+      "beginner": true
+    },
+    "36659": {
+      "name": "Skateboarding Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "36267": {
+      "name": "Student Art History Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35481": {
+      "name": "Alpha Delta Phi Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36693": {
+      "name": "Illini Sheltering Hands Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35788": {
+      "name": "Her Campus Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35711": {
+      "name": "Epsilon Delta Professional Teaching Organization",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37006": {
+      "name": "Campus Volunteer Leadership Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35890": {
+      "name": "IlliniThon",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36881": {
+      "name": "Associated General Contractors of America Student Chapter at University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36476": {
+      "name": "Founders - Illinois Entrepreneurs",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35906": {
+      "name": "Illinois Men's Lacrosse Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36065": {
+      "name": "Minority Association for Future Attorneys",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36274": {
+      "name": "Student Planning Organization",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36186": {
+      "name": "Prospanica",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36638": {
+      "name": "The Gray Matters at the University of Illinois Urbana-Champaign",
+      "time": "casual",
+      "beginner": true
+    },
+    "36101": {
+      "name": "No Strings Attached A Cappella",
+      "time": "serious",
+      "beginner": false
+    },
+    "36326": {
+      "name": "What You Will Theatre Company",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35458": {
+      "name": "Accounting Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36722": {
+      "name": "SKATE for Girls",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36869": {
+      "name": "Zamo Illini",
+      "time": "casual",
+      "beginner": false
+    },
+    "36967": {
+      "name": "Fly Illini",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35487": {
+      "name": "Alpha Kappa Alpha Sorority, Incorporated. Gamma Chapter",
+      "time": "serious",
+      "beginner": true
+    },
+    "35658": {
+      "name": "Data Science and Artificial Intelligence Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35950": {
+      "name": "Indonesian Students Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36432": {
+      "name": "Black Chorus at the University of Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35996": {
+      "name": "Kappa Sigma Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36814": {
+      "name": "Illinois Club Golf Team",
+      "time": "serious",
+      "beginner": false
+    },
+    "36133": {
+      "name": "Phi Alpha Delta - Pre-Law Undergraduate Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36183": {
+      "name": "Project 4 Less",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36188": {
+      "name": "Psi Eta Mu - iSchool Professional Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "35925": {
+      "name": "Illinois Sports Business Conference",
+      "time": "serious",
+      "beginner": true
+    },
+    "36585": {
+      "name": "Sudden Cardiac-Death Awareness Research Foundation: University of Illinois at Urbana-Champaign Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35824": {
+      "name": "Illini CHAARG",
+      "time": "casual",
+      "beginner": true
+    },
+    "35608": {
+      "name": "Child Life Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36698": {
+      "name": "Yu-Gi-Oh Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35625": {
+      "name": "CodeRed",
+      "time": "casual",
+      "beginner": true
+    },
+    "35492": {
+      "name": "Alpha Omicron Pi",
+      "time": "serious",
+      "beginner": true
+    },
+    "35510": {
+      "name": "American Concrete Institute",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35573": {
+      "name": "Bioscience Journal Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35698": {
+      "name": "Egyptian Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35920": {
+      "name": "Illinois Shotokan Karate Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35543": {
+      "name": "Asian Pre-Law Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35737": {
+      "name": "Fulbright Student Association",
+      "time": "casual",
+      "beginner": false
+    },
+    "35733": {
+      "name": "Formosa Volleyball Enthusiasts",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36843": {
+      "name": "Illini Women's Wrestling",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36148": {
+      "name": "Photon Pictures",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36856": {
+      "name": "Pre-PA Latino Minority Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36263": {
+      "name": "Student Academy of Audiology",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36727": {
+      "name": "VAW Global Veterinary Outreach",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36984": {
+      "name": "Illini Sketchers",
+      "time": "casual",
+      "beginner": true
+    },
+    "35489": {
+      "name": "Alpha Kappa Psi Professional Business Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36842": {
+      "name": "Christian Campus Fellowship UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36454": {
+      "name": "Colombian Student Association at the University of Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "35513": {
+      "name": "American Institute of Architecture Students",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36102": {
+      "name": "Noble Print Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36853": {
+      "name": "Anthro Club at the University of Illinois Champaign",
+      "time": "casual",
+      "beginner": true
+    },
+    "35888": {
+      "name": "Illini Wushu Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35538": {
+      "name": "Asha for Education: Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36935": {
+      "name": "The Boring Illini",
+      "time": "serious",
+      "beginner": true
+    },
+    "35612": {
+      "name": "CHOOM",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36945": {
+      "name": "Illini Trombone Society",
+      "time": "casual",
+      "beginner": false
+    },
+    "35776": {
+      "name": "Grupo Illini",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36088": {
+      "name": "National Organization for Business and Engineering",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36123": {
+      "name": "Outlaw",
+      "time": "casual",
+      "beginner": true
+    },
+    "35907": {
+      "name": "Illinois Men's Rowing Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36242": {
+      "name": "Society of Professional Journalists",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37122": {
+      "name": "Rolling Illini",
+      "time": "serious",
+      "beginner": false
+    },
+    "36223": {
+      "name": "Sigma Lambda Beta International Fraternity Inc.-Kappa Chapter",
+      "time": "serious",
+      "beginner": true
+    },
+    "36331": {
+      "name": "Thomistic Institute at University of Illinois at Urbana-Champaign",
+      "time": "casual",
+      "beginner": true
+    },
+    "36330": {
+      "name": "Theta Tau Professional Engineering Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36315": {
+      "name": "The National Organization of Minority Architecture Students",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36381": {
+      "name": "Women in Psychology",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35834": {
+      "name": "Illini Electric Motorsports",
+      "time": "serious",
+      "beginner": true
+    },
+    "35942": {
+      "name": "Illinois Women's Rugby Football Club",
+      "time": "serious",
+      "beginner": true
+    },
+    "36815": {
+      "name": "Women in Music",
+      "time": "casual",
+      "beginner": false
+    },
+    "36787": {
+      "name": "International Genetically Engineered Machine Team at the University of Illinois Urbana-Champaign",
+      "time": "serious",
+      "beginner": true
+    },
+    "35874": {
+      "name": "Illini Swim Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "35676": {
+      "name": "Destino",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35807": {
+      "name": "I-CAUSE",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35705": {
+      "name": "Engineering Student Alumni Ambassadors",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35537": {
+      "name": "Ascend UIUC Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35722": {
+      "name": "Field and Furrow Agronomy Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35852": {
+      "name": "Illini Medical Screening Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36851": {
+      "name": "Hands of Health",
+      "time": "casual",
+      "beginner": true
+    },
+    "35933": {
+      "name": "Illinois Synchronized Skating",
+      "time": "serious",
+      "beginner": false
+    },
+    "36012": {
+      "name": "La Colectiva",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36648": {
+      "name": "Illini Tang Soo Do",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35774": {
+      "name": "Greeks Redefined",
+      "time": "casual",
+      "beginner": true
+    },
+    "36138": {
+      "name": "Phi Chi Theta Professional Business Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36016": {
+      "name": "Lambda Phi Epsilon",
+      "time": "serious",
+      "beginner": true
+    },
+    "36169": {
+      "name": "Pre-Genetic Counseling Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35884": {
+      "name": "Illini Women's Hockey Club",
+      "time": "serious",
+      "beginner": true
+    },
+    "36214": {
+      "name": "Serbian Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35979": {
+      "name": "Jain Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36542": {
+      "name": "Sigma Alpha Epsilon Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "35994": {
+      "name": "Kappa Phi Lambda Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "35482": {
+      "name": "Alpha Delta Pi",
+      "time": "serious",
+      "beginner": true
+    },
+    "36550": {
+      "name": "Society of American Archivists",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36251": {
+      "name": "Spicy Clamato Improv",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36261": {
+      "name": "Strengthening and Empowering Educators of Diverse Statuses",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36408": {
+      "name": "Alpha Phi International Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "36319": {
+      "name": "The Prancing Pearls",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35580": {
+      "name": "The Blading Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "37015": {
+      "name": "The Jazz Club at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36888": {
+      "name": "X-Time at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36866": {
+      "name": "Society of Women in Neuroscience",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35801": {
+      "name": "Hospitality Management Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35873": {
+      "name": "Illini Students Supporting Israel",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35477": {
+      "name": "ALPFA Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35685": {
+      "name": "Earthquake Engineering Research Institute",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35459": {
+      "name": "ACHA Men's Division II Hockey Club at the University of Illinois Urbana-Champaign",
+      "time": "serious",
+      "beginner": false
+    },
+    "35647": {
+      "name": "Crisis Nursery Student Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35725": {
+      "name": "Fizaa",
+      "time": "serious",
+      "beginner": false
+    },
+    "36852": {
+      "name": "The Storybook Collective",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35862": {
+      "name": "Illini Raas",
+      "time": "serious",
+      "beginner": false
+    },
+    "36014": {
+      "name": "La Unidad Latina, Lambda Upsilon Lambda Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36045": {
+      "name": "Malaysian Student Association (MaSA)",
+      "time": "casual",
+      "beginner": true
+    },
+    "35606": {
+      "name": "Chi Omega",
+      "time": "serious",
+      "beginner": true
+    },
+    "36675": {
+      "name": "Psychology Research and Community Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36202": {
+      "name": "Robobrawl",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36132": {
+      "name": "Peruvian Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36597": {
+      "name": "Student Society for Human Resource Management",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36301": {
+      "name": "The Collective Magazine",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36358": {
+      "name": "Varsity Men's Glee Club at the University of Illinois",
+      "time": "serious",
+      "beginner": false
+    },
+    "36386": {
+      "name": "WPGU-FM 107.1",
+      "time": "serious",
+      "beginner": true
+    },
+    "36387": {
+      "name": "Wrapsody Dance Co.",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36265": {
+      "name": "Student Alumni Ambassadors",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36398": {
+      "name": "Zeta Psi Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "35789": {
+      "name": "Hermandad de Sigma Iota Alpha, Incorporada",
+      "time": "serious",
+      "beginner": true
+    },
+    "36232": {
+      "name": "Society for Business Management in Architecture",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36799": {
+      "name": "Women Impacting Supply Chain Excellence",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36165": {
+      "name": "Power Engineers",
+      "time": "casual",
+      "beginner": true
+    },
+    "36966": {
+      "name": "Ahlul Bayt Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35465": {
+      "name": "Actuarial Science Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36795": {
+      "name": "Hispanic Student Nursing Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35966": {
+      "name": "International Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "36409": {
+      "name": "Alpha Xi Delta",
+      "time": "serious",
+      "beginner": true
+    },
+    "36765": {
+      "name": "Black Muslim Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35798": {
+      "name": "Hong Kong Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36889": {
+      "name": "Deeper Life Campus Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35838": {
+      "name": "Illini EV Concept",
+      "time": "serious",
+      "beginner": true
+    },
+    "35663": {
+      "name": "Delta Delta Delta Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "35939": {
+      "name": "Illinois Women's Fastpitch Softball Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "35708": {
+      "name": "English Corner",
+      "time": "casual",
+      "beginner": true
+    },
+    "35961": {
+      "name": "Interfraternity Council",
+      "time": "serious",
+      "beginner": true
+    },
+    "35965": {
+      "name": "International Friendships",
+      "time": "casual",
+      "beginner": true
+    },
+    "36829": {
+      "name": "Infection Prevention and Control Foundation",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36093": {
+      "name": "Neuroscience Student Organization",
+      "time": "casual",
+      "beginner": true
+    },
+    "36478": {
+      "name": "Gamma Phi Beta Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "35991": {
+      "name": "Kappa Delta Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "36128": {
+      "name": "Palestine Children's Relief Fund",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36099": {
+      "name": "NMDP",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36733": {
+      "name": "Phi Kappa Sigma",
+      "time": "serious",
+      "beginner": true
+    },
+    "36174": {
+      "name": "Pre-Pharmacy Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36952": {
+      "name": "MedicZero",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36203": {
+      "name": "Root to Roof",
+      "time": "serious",
+      "beginner": true
+    },
+    "35987": {
+      "name": "Kappa Alpha Pi",
+      "time": "serious",
+      "beginner": true
+    },
+    "36137": {
+      "name": "Phi Chi Premedical Society",
+      "time": "serious",
+      "beginner": true
+    },
+    "36151": {
+      "name": "Pi Beta Phi Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "36779": {
+      "name": "Muslim Tech Collaborative UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36318": {
+      "name": "The Phoenix Improv Company",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36320": {
+      "name": "The Red Shoe Foundation",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36185": {
+      "name": "Undergraduate Research in Scientific Advancement",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36286": {
+      "name": "Taiwanese American Students Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36369": {
+      "name": "Wesley Foundation Student Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35662": {
+      "name": "Delta Chi Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "35566": {
+      "name": "Beta Alpha Psi",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35701": {
+      "name": "Enactus",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36220": {
+      "name": "Sigma Chi Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36430": {
+      "name": "Beta Theta Pi Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36448": {
+      "name": "Chi Psi Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "35623": {
+      "name": "Club Tennis",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35655": {
+      "name": "Dance2XS Caliente",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35813": {
+      "name": "Illini Automotive Group",
+      "time": "casual",
+      "beginner": true
+    },
+    "35539": {
+      "name": "Asian American Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35664": {
+      "name": "Delta Delta Sigma",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36464": {
+      "name": "Delta Gamma Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "36446": {
+      "name": "Chi Epsilon Civil Engineering Honor Society",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35681": {
+      "name": "Divine Youth Associates",
+      "time": "casual",
+      "beginner": true
+    },
+    "35634": {
+      "name": "Competitive Taekwondo Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "35995": {
+      "name": "Kappa Pi Beta National Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36010": {
+      "name": "Korean Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35992": {
+      "name": "Kappa Kappa Gamma",
+      "time": "serious",
+      "beginner": true
+    },
+    "36050": {
+      "name": "MCB Philanthropy",
+      "time": "casual",
+      "beginner": true
+    },
+    "36081": {
+      "name": "National Arab American Medical Association NextGen at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35968": {
+      "name": "International Taekwon-Do Federation Club at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35978": {
+      "name": "It's On Us at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35947": {
+      "name": "In Between at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36797": {
+      "name": "Knowledge Sprout Champaign-Urbana Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36139": {
+      "name": "Phi Delta Epsilon Medical Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36146": {
+      "name": "Philippine Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36115": {
+      "name": "Omega Chi Epsilon - Chemical Engineering Honor Society",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36002": {
+      "name": "KOJOBS",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36235": {
+      "name": "Society for the Promotion of Indian Classical Music and Culture Amongst Youth",
+      "time": "casual",
+      "beginner": true
+    },
+    "36794": {
+      "name": "Project Taqwa UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36288": {
+      "name": "TAMID Group at Illinois",
+      "time": "serious",
+      "beginner": true
+    },
+    "36304": {
+      "name": "The Fashion Network",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35893": {
+      "name": "Illinois Biophysics",
+      "time": "casual",
+      "beginner": true
+    },
+    "35712": {
+      "name": "Equity Research Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35673": {
+      "name": "Design For America at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35616": {
+      "name": "Christian Literature Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35470": {
+      "name": "Afrique Dance Ensemble",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35621": {
+      "name": "Climbing Club at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35876": {
+      "name": "Illini Tango",
+      "time": "casual",
+      "beginner": true
+    },
+    "35794": {
+      "name": "Hispanic Organization of Urban Studies and the Environment",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36736": {
+      "name": "E-Somniacs",
+      "time": "casual",
+      "beginner": true
+    },
+    "36755": {
+      "name": "Black Association of Psychology Students",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35691": {
+      "name": "Economics Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36705": {
+      "name": "Illini Student Advocacy By Illinois PIRG",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35586": {
+      "name": "Bridges International",
+      "time": "casual",
+      "beginner": true
+    },
+    "35654": {
+      "name": "Dance2XS at UIUC",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36100": {
+      "name": "No Comment A Cappella",
+      "time": "serious",
+      "beginner": false
+    },
+    "35727": {
+      "name": "Flippin' Illini Gymnastics Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36832": {
+      "name": "The Philanthropic Playlist",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35844": {
+      "name": "Illini Ice Girls",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35600": {
+      "name": "Chai Town",
+      "time": "serious",
+      "beginner": false
+    },
+    "36644": {
+      "name": "Healthy Smiles",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36939": {
+      "name": "Jewish Society of Engineers and Entrepreneurs",
+      "time": "casual",
+      "beginner": true
+    },
+    "36941": {
+      "name": "La Agencia",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36039": {
+      "name": "Luso-Brazilian Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36481": {
+      "name": "IlliDell of Alpha Gamma Sigma",
+      "time": "serious",
+      "beginner": true
+    },
+    "36059": {
+      "name": "Mimosa Dance Crew",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35895": {
+      "name": "Illinois Club Dodgeball",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36084": {
+      "name": "National Association of Colored Women's Clubs, Inc.",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35729": {
+      "name": "Flying Illini Booster Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36826": {
+      "name": "Physicians for Human Rights",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36006": {
+      "name": "Korean-American Scientists and Engineers Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36195": {
+      "name": "REACH",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36199": {
+      "name": "Reformed University Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35940": {
+      "name": "Illinois Women's Lacrosse Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36516": {
+      "name": "Omega Delta Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36996": {
+      "name": "NextGen Finance Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36789": {
+      "name": "Sigma Alpha Mu Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36763": {
+      "name": "Special Olympics Unified Sports UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36228": {
+      "name": "Sikh Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36671": {
+      "name": "Sustainable Solutions",
+      "time": "serious",
+      "beginner": true
+    },
+    "36600": {
+      "name": "The Dressember Organization of the University of Illinois at Urbana Champaign",
+      "time": "casual",
+      "beginner": true
+    },
+    "36127": {
+      "name": "Pakistani Students Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36227": {
+      "name": "Sigma Psi Zeta Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36690": {
+      "name": "The Skeuomorphics",
+      "time": "casual",
+      "beginner": true
+    },
+    "36201": {
+      "name": "Rho Epsilon, Student Real Estate Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36385": {
+      "name": "Women's Undergraduate Law Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36390": {
+      "name": "Xtension Chords A Cappella",
+      "time": "serious",
+      "beginner": false
+    },
+    "35484": {
+      "name": "Alpha Epsilon Phi Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "35493": {
+      "name": "Alpha Phi Alpha Fraternity, Incorporated",
+      "time": "serious",
+      "beginner": true
+    },
+    "35555": {
+      "name": "Badminton For Fun",
+      "time": "casual",
+      "beginner": true
+    },
+    "35854": {
+      "name": "Illini Mentor Program",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35878": {
+      "name": "Illini Trap and Skeet Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35910": {
+      "name": "Illinois Men's Volleyball Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "36171": {
+      "name": "Pre-Law Honors Society: The Order of Prospective Lawyers",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36591": {
+      "name": "Product Space UIUC",
+      "time": "serious",
+      "beginner": true
+    },
+    "36724": {
+      "name": "Green Leadership Council",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35556": {
+      "name": "Ballet Folklorico Mitotiani",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35568": {
+      "name": "Beta Psi Omega",
+      "time": "serious",
+      "beginner": true
+    },
+    "35665": {
+      "name": "Delta Kappa Delta Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36447": {
+      "name": "Chi Iota Chapter of the Fraternity of Phi Gamma Delta",
+      "time": "serious",
+      "beginner": true
+    },
+    "35485": {
+      "name": "Alpha Epsilon Pi",
+      "time": "serious",
+      "beginner": true
+    },
+    "36344": {
+      "name": "Contract Bridge Illini Orange",
+      "time": "casual",
+      "beginner": true
+    },
+    "35607": {
+      "name": "Chi Sigma Tau National Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36801": {
+      "name": "ACS Polymer and Polymer Materials Science and Engineering Divisions UIUC Student Chapter",
+      "time": "casual",
+      "beginner": true
+    },
+    "35533": {
+      "name": "Armenian Students' Cultural Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35715": {
+      "name": "Evangelical Christian Union",
+      "time": "casual",
+      "beginner": true
+    },
+    "35846": {
+      "name": "Illini Ishaara",
+      "time": "serious",
+      "beginner": false
+    },
+    "36831": {
+      "name": "Assyrian Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36343": {
+      "name": "Tzu Chi Collegiate Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35962": {
+      "name": "International Christian Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35577": {
+      "name": "Black Greek Council",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35790": {
+      "name": "Hillel Leadership Council",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35549": {
+      "name": "Association of Minorities in Political Science",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35877": {
+      "name": "Illini Thaakat Foundation",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36345": {
+      "name": "Fataaka at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36070": {
+      "name": "Moda Belissima",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36511": {
+      "name": "National Association of Hispanic Journalists",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36871": {
+      "name": "Hearts in Practice",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35867": {
+      "name": "Illini Service Dogs",
+      "time": "serious",
+      "beginner": true
+    },
+    "35896": {
+      "name": "Illinois Consulting Group",
+      "time": "serious",
+      "beginner": true
+    },
+    "36937": {
+      "name": "International Society for Pharmaceutical Engineering",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35822": {
+      "name": "Illini Boxing",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36161": {
+      "name": "Polish Club Zagloba",
+      "time": "casual",
+      "beginner": true
+    },
+    "36988": {
+      "name": "SAE Aero @ Illinois",
+      "time": "serious",
+      "beginner": true
+    },
+    "36160": {
+      "name": "Point Four Photography",
+      "time": "casual",
+      "beginner": true
+    },
+    "35488": {
+      "name": "Alpha Kappa Delta Phi",
+      "time": "serious",
+      "beginner": true
+    },
+    "36087": {
+      "name": "National Lawyers Guild",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36206": {
+      "name": "Rural Area Student Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36544": {
+      "name": "Sigma Nu Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36346": {
+      "name": "Ukrainian Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36359": {
+      "name": "Velocity Dance",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37121": {
+      "name": "Project Guild at the University of Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36339": {
+      "name": "TRUTH AND BEAUTY",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36353": {
+      "name": "United Church of Christ Campus Ministry",
+      "time": "casual",
+      "beginner": true
+    },
+    "36384": {
+      "name": "Women's Glee Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "37053": {
+      "name": "SpeakBridge",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36397": {
+      "name": "Zeta Phi Beta Sorority, Inc. Nu Delta Chapter",
+      "time": "serious",
+      "beginner": true
+    },
+    "36406": {
+      "name": "Alpha Gamma Rho",
+      "time": "serious",
+      "beginner": true
+    },
+    "35814": {
+      "name": "Illini Awaaz A Cappella",
+      "time": "serious",
+      "beginner": false
+    },
+    "36931": {
+      "name": "Illini4Israel",
+      "time": "casual",
+      "beginner": true
+    },
+    "35998": {
+      "name": "Keramos",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36382": {
+      "name": "Women of Color",
+      "time": "casual",
+      "beginner": true
+    },
+    "35871": {
+      "name": "Illini Student Musicals",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35656": {
+      "name": "Dancing Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35886": {
+      "name": "Illini Women's Water Polo",
+      "time": "serious",
+      "beginner": true
+    },
+    "35675": {
+      "name": "Design Movement",
+      "time": "casual",
+      "beginner": true
+    },
+    "35678": {
+      "name": "Dheem",
+      "time": "serious",
+      "beginner": false
+    },
+    "35652": {
+      "name": "CSC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35666": {
+      "name": "Delta Phi Omega Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "35779": {
+      "name": "Hack4Impact UIUC",
+      "time": "serious",
+      "beginner": false
+    },
+    "35757": {
+      "name": "Global Studies Professional Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36667": {
+      "name": "Iota Phi Lambda Sorority Incorporated",
+      "time": "serious",
+      "beginner": true
+    },
+    "35743": {
+      "name": "Gamma Phi Omega International Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36879": {
+      "name": "Life-Line Bridge Foundation",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36800": {
+      "name": "Mariachi Alma de la Universidad de Illinois",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37149": {
+      "name": "Dunking Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35689": {
+      "name": "Ecclesia",
+      "time": "casual",
+      "beginner": true
+    },
+    "36964": {
+      "name": "Emergency Medical Readiness Group",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36833": {
+      "name": "Minorities in Public Health",
+      "time": "casual",
+      "beginner": true
+    },
+    "36011": {
+      "name": "K-Project",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36028": {
+      "name": "Legend Dance Company",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35740": {
+      "name": "Gah Rahk Mah Dahng",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35750": {
+      "name": "Ghungroo Dance Company",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35938": {
+      "name": "Illinois Women's Club Basketball",
+      "time": "serious",
+      "beginner": false
+    },
+    "36091": {
+      "name": "Naval Reserve Officers Training Corps",
+      "time": "serious",
+      "beginner": true
+    },
+    "35468": {
+      "name": "African Cultural Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36141": {
+      "name": "Phi Eta Sigma National Honor Society",
+      "time": "casual",
+      "beginner": false
+    },
+    "37022": {
+      "name": "Muslim Business Student Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36217": {
+      "name": "Sibshops UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36324": {
+      "name": "Student Organ Donation Advocates",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36366": {
+      "name": "Vitality Dance Team",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36204": {
+      "name": "Roselle",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36225": {
+      "name": "Sigma Phi Delta Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36548": {
+      "name": "Society for Equity in Astronomy",
+      "time": "casual",
+      "beginner": true
+    },
+    "36573": {
+      "name": "Udaan",
+      "time": "serious",
+      "beginner": true
+    },
+    "36271": {
+      "name": "Student Media Marketing Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36719": {
+      "name": "Arabic Debate Student Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35946": {
+      "name": "ImagiNation Dance Crew",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36694": {
+      "name": "Film Scoring at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36008": {
+      "name": "Korean Jesus-Love Church",
+      "time": "casual",
+      "beginner": true
+    },
+    "36129": {
+      "name": "Panhellenic Council",
+      "time": "serious",
+      "beginner": true
+    },
+    "37011": {
+      "name": "UAV@Illinois",
+      "time": "serious",
+      "beginner": true
+    },
+    "36310": {
+      "name": "The Illinois Alt. Protein Project",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35490": {
+      "name": "Alpha Omega Campus Ministry",
+      "time": "casual",
+      "beginner": true
+    },
+    "35491": {
+      "name": "Alpha Omega Epsilon Engineering Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "35496": {
+      "name": "Alpha Pi Sigma Sorority, Incorporated. - Xi Chapter",
+      "time": "serious",
+      "beginner": true
+    },
+    "35787": {
+      "name": "Hellenic Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35902": {
+      "name": "Illinois Golf League",
+      "time": "casual",
+      "beginner": true
+    },
+    "35904": {
+      "name": "Illinois Medical Advancements through Design and Engineering",
+      "time": "serious",
+      "beginner": true
+    },
+    "35820": {
+      "name": "Illini Blockchain",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36997": {
+      "name": "Dance2XS LUXE",
+      "time": "serious",
+      "beginner": false
+    },
+    "35540": {
+      "name": "Asian American Coalition Combating Oppression, Racism, and Discrimination",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35773": {
+      "name": "Greek InterVarsity Christian Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35668": {
+      "name": "Delta Sigma Theta Sorority, Inc Alpha Nu Chapter",
+      "time": "serious",
+      "beginner": true
+    },
+    "37012": {
+      "name": "Illinois Student Council on Family Relations",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35674": {
+      "name": "Design Innovation Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35680": {
+      "name": "Diverse Curlz",
+      "time": "casual",
+      "beginner": true
+    },
+    "36461": {
+      "name": "Crossway",
+      "time": "casual",
+      "beginner": true
+    },
+    "35560": {
+      "name": "Baptist Campus Ministries",
+      "time": "casual",
+      "beginner": true
+    },
+    "35561": {
+      "name": "Baptist Chinese Campus Ministries",
+      "time": "casual",
+      "beginner": true
+    },
+    "35567": {
+      "name": "Beta Chi Theta Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "35816": {
+      "name": "Illini Barbell",
+      "time": "casual",
+      "beginner": true
+    },
+    "36013": {
+      "name": "La Fuerza Flamenca",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36983": {
+      "name": "Future Women in Sports",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36018": {
+      "name": "Lambda Theta Phi Latin Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36030": {
+      "name": "Les Claviers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36004": {
+      "name": "Korean Art Architecture Design Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36880": {
+      "name": "Empower Through Health Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35744": {
+      "name": "Gargoyles Honors Society",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36096": {
+      "name": "New Life Korean Church",
+      "time": "casual",
+      "beginner": true
+    },
+    "36816": {
+      "name": "Invisible Illness Awareness at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36883": {
+      "name": "Jannah Circle UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36813": {
+      "name": "Organization for Latines in Audiology and Speech-language Pathology",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36775": {
+      "name": "Illini Plant Futures Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36095": {
+      "name": "New City Collegiate",
+      "time": "casual",
+      "beginner": true
+    },
+    "36216": {
+      "name": "She's the First UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36517": {
+      "name": "Operation Smile, UIUC Chapter",
+      "time": "casual",
+      "beginner": true
+    },
+    "36258": {
+      "name": "Stiletto Queens",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36191": {
+      "name": "Quant",
+      "time": "serious",
+      "beginner": false
+    },
+    "36313": {
+      "name": "The Kat Walk",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36112": {
+      "name": "Odd Request Improv",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36980": {
+      "name": "The American Lung Cancer Screening Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36752": {
+      "name": "Cover 2 Cover",
+      "time": "casual",
+      "beginner": true
+    },
+    "35751": {
+      "name": "Gift of Life UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36003": {
+      "name": "Korean American Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36356": {
+      "name": "University YMCA Student Board",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35636": {
+      "name": "Conch Shell Mental Support",
+      "time": "casual",
+      "beginner": true
+    },
+    "36965": {
+      "name": "e-NABLE Prosthetics UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35667": {
+      "name": "Delta Sigma Pi Business Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "35638": {
+      "name": "Cornerstone Christian Student Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35945": {
+      "name": "Illio Yearbook",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35758": {
+      "name": "Glory Nation Prayer City",
+      "time": "casual",
+      "beginner": true
+    },
+    "36859": {
+      "name": "Kappa Phi Gamma Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36007": {
+      "name": "Korean Illinois Football Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36249": {
+      "name": "Special Populations' Student Health Concerns Committee",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36338": {
+      "name": "True Vine",
+      "time": "casual",
+      "beginner": true
+    },
+    "36342": {
+      "name": "Twin City Bible Church Students Organization",
+      "time": "casual",
+      "beginner": true
+    },
+    "36218": {
+      "name": "Sigma Alpha Iota International Music Fraternity for Women",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36993": {
+      "name": "Techné",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35763": {
+      "name": "Gospel Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "36652": {
+      "name": "Illinakia",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35476": {
+      "name": "TVC College",
+      "time": "casual",
+      "beginner": true
+    },
+    "36543": {
+      "name": "Sigma Beta Rho Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36991": {
+      "name": "IlliniExams",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36827": {
+      "name": "Student Consortium for Conservation GIS and Remote Sensing",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36392": {
+      "name": "Young Americans for Liberty",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36433": {
+      "name": "Black Creators Network",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35500": {
+      "name": "Alpha Tau Alpha/Ag Ed Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36663": {
+      "name": "Omega Psi Phi Fraternity, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "35456": {
+      "name": "A Space",
+      "time": "casual",
+      "beginner": true
+    },
+    "35463": {
+      "name": "Acts Campus Ministry at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "37039": {
+      "name": "A Better Place",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36958": {
+      "name": "FIRST Illini Robotics",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37153": {
+      "name": "Connect @ UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "37099": {
+      "name": "Alpha Kappa Lambda",
+      "time": "serious",
+      "beginner": true
+    },
+    "37167": {
+      "name": "Detonation Propulsion at Illinois (DPI)",
+      "time": "serious",
+      "beginner": true
+    },
+    "36412": {
+      "name": "American Railway Engineering and Maintenance-of-Way Association Student Chapter at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35466": {
+      "name": "Adventure Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37144": {
+      "name": "Beyond the Surface at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37076": {
+      "name": "Chords @ Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35829": {
+      "name": "Illini Cycling",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37069": {
+      "name": "Christian Business Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "37157": {
+      "name": "BioData Society at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37049": {
+      "name": "Combating Screen Time Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35571": {
+      "name": "Biomedical Engineering Journal Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35703": {
+      "name": "Engineering Council",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35919": {
+      "name": "Illinois Semiconductor Student Alliance",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37089": {
+      "name": "Afterwards: Arts in Medicine",
+      "time": "casual",
+      "beginner": true
+    },
+    "35585": {
+      "name": "Brave New Midnight",
+      "time": "casual",
+      "beginner": true
+    },
+    "35588": {
+      "name": "BuildIllinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37074": {
+      "name": "Cards4Kids",
+      "time": "casual",
+      "beginner": true
+    },
+    "37021": {
+      "name": "AI Alignment @ Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37150": {
+      "name": "Forecasting and Decision Intelligence at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37165": {
+      "name": "AI for Business and Entrepreneurship @ UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37065": {
+      "name": "Chambana Bhangra Squad",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35601": {
+      "name": "Champaign-Urbana Business and Engineering Consulting",
+      "time": "serious",
+      "beginner": true
+    },
+    "35604": {
+      "name": "Character Creation Hub",
+      "time": "casual",
+      "beginner": true
+    },
+    "35478": {
+      "name": "Alpha Chi Omega",
+      "time": "serious",
+      "beginner": true
+    },
+    "35883": {
+      "name": "Illini Wildlife and Conservation Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36592": {
+      "name": "Ghost Electric Motorcycles",
+      "time": "serious",
+      "beginner": true
+    },
+    "36407": {
+      "name": "Alpha Investment Management Partners",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35642": {
+      "name": "Cosplay Design League",
+      "time": "casual",
+      "beginner": true
+    },
+    "35609": {
+      "name": "Chinese Engineering Students Association (CESA)",
+      "time": "casual",
+      "beginner": true
+    },
+    "35610": {
+      "name": "Chinese Language Association for International Development",
+      "time": "casual",
+      "beginner": true
+    },
+    "37113": {
+      "name": "Christian Medical and Dental Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "35618": {
+      "name": "Christians on Campus",
+      "time": "casual",
+      "beginner": true
+    },
+    "35864": {
+      "name": "Illini Rhythm Syndicate",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35999": {
+      "name": "Kick Brass - Brass Band",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35581": {
+      "name": "BLNKD",
+      "time": "casual",
+      "beginner": true
+    },
+    "36887": {
+      "name": "Climbing Illini Competitive Team at UIUC",
+      "time": "serious",
+      "beginner": false
+    },
+    "36616": {
+      "name": "Also Known As Improv (AKA Improv)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37156": {
+      "name": "Illinois Computational Physics Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37002": {
+      "name": "Alternative Seasonal Breaks at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37142": {
+      "name": "American Academy of Environmental Engineers and Scientists – UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35504": {
+      "name": "American Advertising Federation at the University of Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35682": {
+      "name": "DIY Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "36809": {
+      "name": "Clubs Communities",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36674": {
+      "name": "Documentary Club at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37128": {
+      "name": "Co-Ed Flag Football at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "37135": {
+      "name": "Leading Women of Tomorrow UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36673": {
+      "name": "FinTech Student Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37083": {
+      "name": "First Generation and Low Income in Medicine",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35865": {
+      "name": "Illini Ridgebacks Quadball Team",
+      "time": "serious",
+      "beginner": true
+    },
+    "37046": {
+      "name": "American Institute of Steel Construction University of Illinois Student Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35866": {
+      "name": "Illini Rotaract Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35565": {
+      "name": "Best Buddies International",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35572": {
+      "name": "Biomedical Engineering Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35905": {
+      "name": "Illinois Men's Club Basketball",
+      "time": "serious",
+      "beginner": true
+    },
+    "36847": {
+      "name": "American Society of Landscape Architecture University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35525": {
+      "name": "American Society of Mechanical Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36780": {
+      "name": "Game Theory Optimal Illini",
+      "time": "casual",
+      "beginner": false
+    },
+    "37018": {
+      "name": "Generation She @ UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35643": {
+      "name": "Covenant Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35526": {
+      "name": "Amnesty International 124",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37023": {
+      "name": "Black Student Nursing Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37064": {
+      "name": "Geoguessr Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36929": {
+      "name": "Craft Bakers Union",
+      "time": "casual",
+      "beginner": true
+    },
+    "36459": {
+      "name": "Creative Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "36435": {
+      "name": "Black, Indigenous, and Latino in Tech - B[U]ILT by ColorStack",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37101": {
+      "name": "Electric Orchestra at UIUC",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35582": {
+      "name": "Blood Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35645": {
+      "name": "Cricket Club of Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35584": {
+      "name": "Brain Matters",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36034": {
+      "name": "Life Drawing Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37125": {
+      "name": "Brawl Stars Society at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "37020": {
+      "name": "Empty Desks",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35911": {
+      "name": "Illinois MicroTech",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36754": {
+      "name": "Brazilian Student Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35795": {
+      "name": "Historical European Martial Arts Urbana/Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35914": {
+      "name": "Illinois National Organization for the Professional Advancement of Black Chemists and Chemical Engineers Student Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35915": {
+      "name": "Illinois Open Ultimate Frisbee Team",
+      "time": "serious",
+      "beginner": true
+    },
+    "35916": {
+      "name": "Illinois Rip Chords",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36149": {
+      "name": "Physical Education Teacher Education Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36823": {
+      "name": "Animal Liberation UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36975": {
+      "name": "Bucket Golf Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "35804": {
+      "name": "Human Factors and Ergonomics Society at the University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36163": {
+      "name": "Positive Pre-Meds",
+      "time": "casual",
+      "beginner": true
+    },
+    "37038": {
+      "name": "Building Connections UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "37070": {
+      "name": "Built 2 Heal",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37041": {
+      "name": "Campana de Salud",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37061": {
+      "name": "CU College Age",
+      "time": "casual",
+      "beginner": true
+    },
+    "36840": {
+      "name": "I-Public Affairs Committee",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35812": {
+      "name": "Illini 4000",
+      "time": "serious",
+      "beginner": true
+    },
+    "35713": {
+      "name": "Eta Kappa Nu Electrical and Computer Engineering Society",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36486": {
+      "name": "Illini ARC Robotics",
+      "time": "serious",
+      "beginner": true
+    },
+    "36940": {
+      "name": "Architecture Student Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35534": {
+      "name": "Army ROTC Cadet Council",
+      "time": "serious",
+      "beginner": true
+    },
+    "35717": {
+      "name": "FACES Consulting",
+      "time": "serious",
+      "beginner": true
+    },
+    "35536": {
+      "name": "Arpeggia",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35887": {
+      "name": "Illini World Taekwondo",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36781": {
+      "name": "Cancer Health Advocacy, Research, and Mentorship at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36221": {
+      "name": "Sigma Delta Tau",
+      "time": "serious",
+      "beginner": true
+    },
+    "37055": {
+      "name": "CarlePride",
+      "time": "casual",
+      "beginner": false
+    },
+    "36130": {
+      "name": "Penny Dreadful Players",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37026": {
+      "name": "Female Future Health Professionals",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37034": {
+      "name": "Illini Yoyo Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "37044": {
+      "name": "Grainger Engineering Modeling and Simulations",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36948": {
+      "name": "Chammak Dance Team",
+      "time": "serious",
+      "beginner": false
+    },
+    "37126": {
+      "name": "Floating Puff Idol Group",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37090": {
+      "name": "Illini Health Hub",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35923": {
+      "name": "Illinois Space Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36749": {
+      "name": "Association of Minority Mental Health Practitioners",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35937": {
+      "name": "Illinois Underwater Hockey",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35551": {
+      "name": "Astronomical Society at the University of Illinois at Urbana-Champaign",
+      "time": "casual",
+      "beginner": true
+    },
+    "37094": {
+      "name": "Campus & Community Collective",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35669": {
+      "name": "Delta Upsilon",
+      "time": "serious",
+      "beginner": true
+    },
+    "36930": {
+      "name": "Aventa BHC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37098": {
+      "name": "Chem E Cube UIUC",
+      "time": "serious",
+      "beginner": true
+    },
+    "35552": {
+      "name": "Avicenna Community Health Center Student Initiative",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35778": {
+      "name": "Habitat for Humanity Campus Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36944": {
+      "name": "Future United Executives and Leaders",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35742": {
+      "name": "Gamma Iota Sigma",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36428": {
+      "name": "Baltic Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35853": {
+      "name": "Illini Mens' Water Polo Club",
+      "time": "serious",
+      "beginner": true
+    },
+    "37108": {
+      "name": "Innovators In Action",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35454": {
+      "name": "4 Paws for Ability at the University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36401": {
+      "name": "4-H House Cooperative Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "35613": {
+      "name": "Christ Community",
+      "time": "casual",
+      "beginner": true
+    },
+    "37164": {
+      "name": "Global Dental Brigades UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35696": {
+      "name": "Education Law and Policy Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37100": {
+      "name": "Coloring Hours UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35952": {
+      "name": "Institute for Scientific Progress, Innovation, Research and Edutraining",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35637": {
+      "name": "Coptic Orthodox Christian Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35857": {
+      "name": "Illini Painting Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35863": {
+      "name": "Illini Railroad Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "35960": {
+      "name": "Interfaith in Action",
+      "time": "casual",
+      "beginner": true
+    },
+    "35569": {
+      "name": "Beta Sigma Psi",
+      "time": "serious",
+      "beginner": true
+    },
+    "35974": {
+      "name": "Iranian Heritage Foundation",
+      "time": "casual",
+      "beginner": true
+    },
+    "35780": {
+      "name": "Harmony Ballet",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35501": {
+      "name": "Alpha Tau Omega: Gamma Zeta",
+      "time": "serious",
+      "beginner": true
+    },
+    "37063": {
+      "name": "Jam Club Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "36873": {
+      "name": "Break Point Step Team at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36462": {
+      "name": "C-U Cinefile",
+      "time": "casual",
+      "beginner": true
+    },
+    "35986": {
+      "name": "Journey International Ministry",
+      "time": "casual",
+      "beginner": true
+    },
+    "35591": {
+      "name": "Camp Kesem at University of Illinois",
+      "time": "serious",
+      "beginner": true
+    },
+    "36001": {
+      "name": "Kings Assembly Redeemed Christian Church of God",
+      "time": "casual",
+      "beginner": true
+    },
+    "35524": {
+      "name": "American Society of Civil Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37088": {
+      "name": "Healthy Strides at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "37096": {
+      "name": "Korean-Inspired Community For Kicking Sports",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37152": {
+      "name": "Hologram Vocaloid Concert Collective",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35826": {
+      "name": "Illini Chinese Christian Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "36825": {
+      "name": "Illini Creative Impact",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36978": {
+      "name": "Labor and Industrial Relations Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36926": {
+      "name": "Competitive Illini Squash Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "35955": {
+      "name": "Institute of Transportation Engineers UIUC Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36019": {
+      "name": "LAS Leaders",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35849": {
+      "name": "Illini Life Student Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "36934": {
+      "name": "Left Wing Students for Change",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36032": {
+      "name": "LGBTJew",
+      "time": "casual",
+      "beginner": true
+    },
+    "36757": {
+      "name": "Mahjong Club at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "37071": {
+      "name": "BloomHer Health",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35830": {
+      "name": "Illini Dairy Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36762": {
+      "name": "Make Your Own World DIY Club in UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36465": {
+      "name": "Delta Kappa Epsilon : Delta Pi",
+      "time": "serious",
+      "beginner": true
+    },
+    "36974": {
+      "name": "Medicine4Youth @ UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36052": {
+      "name": "MedLaunch",
+      "time": "serious",
+      "beginner": true
+    },
+    "35695": {
+      "name": "Education And Training For Health",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37130": {
+      "name": "Illinois Division III Club Baseball",
+      "time": "serious",
+      "beginner": false
+    },
+    "36955": {
+      "name": "Mo's Burritos Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37009": {
+      "name": "Moroccan Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36932": {
+      "name": "Mountain of Fire Campus Fellowship",
+      "time": "casual",
+      "beginner": true
+    },
+    "35670": {
+      "name": "Delta Zeta",
+      "time": "serious",
+      "beginner": true
+    },
+    "35735": {
+      "name": "French Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37028": {
+      "name": "Music for a Cause",
+      "time": "moderate",
+      "beginner": false
+    },
+    "35749": {
+      "name": "Geotechnical Engineering Student Organization",
+      "time": "casual",
+      "beginner": true
+    },
+    "37082": {
+      "name": "Muslims in Pre-Health",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35861": {
+      "name": "Illini Pullers of the ASABE ¼ Scale Tractor Design Team",
+      "time": "serious",
+      "beginner": true
+    },
+    "36510": {
+      "name": "National Association of Black Journalists",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36735": {
+      "name": "Illinois Economic Insights",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37161": {
+      "name": "National Defense Society at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37066": {
+      "name": "National Society of Black Physicists - University of Illinois Urbana-Champaign Student Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37078": {
+      "name": "Green Street Eats and Culture",
+      "time": "casual",
+      "beginner": true
+    },
+    "37073": {
+      "name": "Institute of Nuclear Materials Management Student Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37059": {
+      "name": "Neogenesis",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36094": {
+      "name": "NeuroTech@UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37104": {
+      "name": "Health Policy/American Medical Association Interest Group",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37054": {
+      "name": "North Star",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37072": {
+      "name": "OPERA- Organization for Prototyping, Experimentation, Realization, and Applications",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35815": {
+      "name": "Illini Badminton Intercollegiate Sports Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36739": {
+      "name": "Partners in Health Engage at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37035": {
+      "name": "Percussion Society of UIUC",
+      "time": "casual",
+      "beginner": false
+    },
+    "35825": {
+      "name": "Illini Chess Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37001": {
+      "name": "Illini Karting",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36878": {
+      "name": "Japanese Language Table By Students",
+      "time": "casual",
+      "beginner": true
+    },
+    "36140": {
+      "name": "Phi Delta Phi - Illini Hall",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36522": {
+      "name": "Phi Kappa Psi",
+      "time": "serious",
+      "beginner": true
+    },
+    "36593": {
+      "name": "Illini MediMech",
+      "time": "serious",
+      "beginner": true
+    },
+    "36144": {
+      "name": "Phi Sigma Kappa",
+      "time": "serious",
+      "beginner": true
+    },
+    "37033": {
+      "name": "Illini Redstone Computing",
+      "time": "casual",
+      "beginner": true
+    },
+    "35993": {
+      "name": "Kappa Kappa Psi",
+      "time": "serious",
+      "beginner": false
+    },
+    "37040": {
+      "name": "Pious Projects",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37109": {
+      "name": "Illini Stubs",
+      "time": "casual",
+      "beginner": true
+    },
+    "36037": {
+      "name": "Liquid Rocketry at Illinois",
+      "time": "serious",
+      "beginner": true
+    },
+    "37169": {
+      "name": "PokeIllini Trainers",
+      "time": "casual",
+      "beginner": true
+    },
+    "37084": {
+      "name": "Pollinator Garden Network",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36047": {
+      "name": "Material Advantage",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37103": {
+      "name": "Pre-Anesthesiologist Assistant Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36653": {
+      "name": "Pre-Medical Asian Pacific American Medical Student Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36985": {
+      "name": "Medical Ethics After Dark",
+      "time": "casual",
+      "beginner": true
+    },
+    "36120": {
+      "name": "OTCR Consulting",
+      "time": "serious",
+      "beginner": true
+    },
+    "37014": {
+      "name": "Palestinian American Medical Association at the University of Illinois at Urbana Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35898": {
+      "name": "Illinois Data Science Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36774": {
+      "name": "Macro Investing Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37095": {
+      "name": "Physics Outreach and Instruction through New Technologies",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36184": {
+      "name": "Project Code UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37137": {
+      "name": "Model Illinois Government",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36961": {
+      "name": "Project Gem Cutter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36025": {
+      "name": "League of Linguists",
+      "time": "casual",
+      "beginner": true
+    },
+    "36999": {
+      "name": "Project Level the Field: University of Illinois at Urbana-Champaign Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36526": {
+      "name": "Phi Sigma Sigma",
+      "time": "serious",
+      "beginner": true
+    },
+    "36990": {
+      "name": "Illinois Film Acting Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37024": {
+      "name": "Illinois Political Consulting",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36819": {
+      "name": "Public Policy Leaders",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37133": {
+      "name": "Naginata Club at the University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35448": {
+      "name": "Illinois Student Government",
+      "time": "serious",
+      "beginner": true
+    },
+    "35935": {
+      "name": "Illinois Triathlon Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36535": {
+      "name": "Red Bison Ecological Restoration",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37132": {
+      "name": "Mattea's Joy UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36976": {
+      "name": "Revamp",
+      "time": "serious",
+      "beginner": true
+    },
+    "36090": {
+      "name": "National Student Speech Language and Hearing Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36981": {
+      "name": "Roots Reimagined Theater",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36192": {
+      "name": "Queer Book Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37139": {
+      "name": "Science Olympiad at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36212": {
+      "name": "Security Studies Group",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35970": {
+      "name": "InterVarsity Christian Fellowship - Illinois Undergrad Chapter",
+      "time": "casual",
+      "beginner": true
+    },
+    "36215": {
+      "name": "SGI Buddhists for World Peace",
+      "time": "casual",
+      "beginner": true
+    },
+    "35983": {
+      "name": "JET - Jewish Education Team",
+      "time": "casual",
+      "beginner": true
+    },
+    "36963": {
+      "name": "Justice Under Restorative Youth",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36222": {
+      "name": "Sigma Gamma Rho Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "35989": {
+      "name": "Kappa Alpha Theta Sorority",
+      "time": "serious",
+      "beginner": true
+    },
+    "35963": {
+      "name": "Silicon Valley Without Borders",
+      "time": "serious",
+      "beginner": true
+    },
+    "35847": {
+      "name": "Kendo and Naginata club at the University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36234": {
+      "name": "Society for the Advancement of Chicanos and Native Americans in Science - UIUC Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36524": {
+      "name": "Phi Kappa Theta Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "37086": {
+      "name": "Rooted at McKinley and Presby",
+      "time": "casual",
+      "beginner": true
+    },
+    "36240": {
+      "name": "Society of Hispanic Professional Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36142": {
+      "name": "Phi Gamma Nu Professional Business Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36245": {
+      "name": "Society of Women In Public Affairs",
+      "time": "serious",
+      "beginner": true
+    },
+    "36654": {
+      "name": "LCMS-U Lutherans at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "37154": {
+      "name": "pitchME@UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37029": {
+      "name": "Sports and Gaming Project Management",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36738": {
+      "name": "Sprout UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37087": {
+      "name": "Stop the Bleed UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36275": {
+      "name": "Students Consulting for Nonprofit Organizations",
+      "time": "serious",
+      "beginner": true
+    },
+    "37042": {
+      "name": "Students for Environmental Engineering & Design",
+      "time": "serious",
+      "beginner": true
+    },
+    "37120": {
+      "name": "Sociolinguistics Association at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "36778": {
+      "name": "Special Warfare Club",
+      "time": "serious",
+      "beginner": false
+    },
+    "37092": {
+      "name": "Succulent Stand-up Comedy UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "37051": {
+      "name": "Mu Sigma Lambda",
+      "time": "serious",
+      "beginner": true
+    },
+    "36283": {
+      "name": "Supply Chain Management Association an ASCM Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36293": {
+      "name": "Taylor Swift Society",
+      "time": "casual",
+      "beginner": true
+    },
+    "37110": {
+      "name": "Telecommunication Systems at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37159": {
+      "name": "Roblox Club at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "37007": {
+      "name": "The Citizen Foundation",
+      "time": "casual",
+      "beginner": true
+    },
+    "36272": {
+      "name": "Student Nurses' Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36089": {
+      "name": "National Society of Black Engineers",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36512": {
+      "name": "National Society of Collegiate Scholars",
+      "time": "casual",
+      "beginner": false
+    },
+    "37037": {
+      "name": "The Dermatology Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36802": {
+      "name": "The Diabetes Link",
+      "time": "casual",
+      "beginner": true
+    },
+    "36933": {
+      "name": "The Emerald Illini, Irish Dance Club",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37141": {
+      "name": "Students for a Democratic Society UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36309": {
+      "name": "The Illini Swing Society",
+      "time": "casual",
+      "beginner": true
+    },
+    "36784": {
+      "name": "The King's Guard",
+      "time": "casual",
+      "beginner": true
+    },
+    "36317": {
+      "name": "The Other Guys",
+      "time": "serious",
+      "beginner": false
+    },
+    "36113": {
+      "name": "Off The Record",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37129": {
+      "name": "One Health Alliance At Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37032": {
+      "name": "The Playbook",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36231": {
+      "name": "Social Gaming Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "37047": {
+      "name": "The APEX Dental and Medical Fine Motor Skills Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36689": {
+      "name": "Pascal Study Center",
+      "time": "casual",
+      "beginner": true
+    },
+    "36928": {
+      "name": "Snacks of the World",
+      "time": "casual",
+      "beginner": true
+    },
+    "37017": {
+      "name": "Society for the Advancement of Material and Process Engineering UIUC Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36238": {
+      "name": "Society for Women in Physics",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36523": {
+      "name": "Phi Kappa Tau Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36329": {
+      "name": "Themed Entertainment Association at University of Illinois Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36567": {
+      "name": "Theta Chi Fraternity - Rho Chapter",
+      "time": "serious",
+      "beginner": true
+    },
+    "36568": {
+      "name": "Theta Xi Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "36977": {
+      "name": "UC Yiddishkeit",
+      "time": "casual",
+      "beginner": true
+    },
+    "36962": {
+      "name": "Poetry Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36244": {
+      "name": "Society of Women in Business",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36347": {
+      "name": "Undergraduate History Journal at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36348": {
+      "name": "Undergraduate Law Review at the University of Illinois at Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36717": {
+      "name": "Undergraduate Pre-PhD Society",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36956": {
+      "name": "Underground Stand-Up Comedy",
+      "time": "casual",
+      "beginner": false
+    },
+    "36287": {
+      "name": "Taiwanese Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "37136": {
+      "name": "Vantage Acquisitions Group",
+      "time": "serious",
+      "beginner": false
+    },
+    "36361": {
+      "name": "Veterinarians as One Inclusive Community for Empowerment",
+      "time": "casual",
+      "beginner": false
+    },
+    "37013": {
+      "name": "Transform",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36340": {
+      "name": "Turkish Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36363": {
+      "name": "Vietnamese Student Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36365": {
+      "name": "Vis-A-Vis Tutoring",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37151": {
+      "name": "Women for Afghan Women",
+      "time": "casual",
+      "beginner": true
+    },
+    "37000": {
+      "name": "The Emirati Student Majlis",
+      "time": "casual",
+      "beginner": true
+    },
+    "36308": {
+      "name": "The Illini Metagamers",
+      "time": "casual",
+      "beginner": true
+    },
+    "37080": {
+      "name": "The Legacy Video Project at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37067": {
+      "name": "The Literary Atlas",
+      "time": "casual",
+      "beginner": true
+    },
+    "36579": {
+      "name": "Women In CyberSecurity Student Chapter",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36378": {
+      "name": "Women in Electrical and Computer Engineering",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37148": {
+      "name": "Vietnamese Families and Students Community at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36229": {
+      "name": "Singapore Students Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36747": {
+      "name": "Yarn & Unity",
+      "time": "casual",
+      "beginner": true
+    },
+    "36341": {
+      "name": "Turning Point USA",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36596": {
+      "name": "Sri Lankan Cultural Association",
+      "time": "casual",
+      "beginner": true
+    },
+    "36388": {
+      "name": "Wrestling Club at University of Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36979": {
+      "name": "United Against Inequities in Disease",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37079": {
+      "name": "United Architecture and Engineering Students",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36957": {
+      "name": "Untitled Musical Improv Co",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37045": {
+      "name": "Urbana Champaign Student Senators Caucus",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37025": {
+      "name": "Sudanese Student Org",
+      "time": "casual",
+      "beginner": true
+    },
+    "36364": {
+      "name": "Virtual Reality Club at UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "36611": {
+      "name": "Alpha Sigma Omega Latina Sorority, Inc.",
+      "time": "serious",
+      "beginner": true
+    },
+    "36726": {
+      "name": "7 in 3 Bible Study Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36668": {
+      "name": "Acacia Fraternity",
+      "time": "serious",
+      "beginner": true
+    },
+    "35754": {
+      "name": "Girls Next Door A Cappella",
+      "time": "serious",
+      "beginner": false
+    },
+    "37081": {
+      "name": "Girls Who Lead at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36380": {
+      "name": "Women in Nuclear Student Chapter at the University of Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36804": {
+      "name": "Global Medical Missions Alliance",
+      "time": "casual",
+      "beginner": true
+    },
+    "35515": {
+      "name": "American Library Association Student Chapter at the University of Illinois, Urbana-Champaign",
+      "time": "casual",
+      "beginner": true
+    },
+    "35503": {
+      "name": "Altgeld Ringers",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36989": {
+      "name": "Bake The World UIUC",
+      "time": "casual",
+      "beginner": true
+    },
+    "35782": {
+      "name": "Healing Everything And Reaching The Soul",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35831": {
+      "name": "Illini Dancesport",
+      "time": "serious",
+      "beginner": true
+    },
+    "35832": {
+      "name": "Illini Democrats",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37091": {
+      "name": "Women in Medicine",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36697": {
+      "name": "Illini Fly Fishing",
+      "time": "casual",
+      "beginner": true
+    },
+    "36607": {
+      "name": "Illini Chamber Strings (ICS)",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36743": {
+      "name": "Illini Saxophone Club",
+      "time": "casual",
+      "beginner": false
+    },
+    "37102": {
+      "name": "Illinois Luddite Society",
+      "time": "casual",
+      "beginner": true
+    },
+    "37027": {
+      "name": "Illinois Global ESG Leadership Association",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36645": {
+      "name": "Illinois Healthcare Mentorship Group (IHMG)",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37134": {
+      "name": "International Student Entrepreneurship Association at UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "35976": {
+      "name": "iRobotics",
+      "time": "serious",
+      "beginner": true
+    },
+    "37114": {
+      "name": "Journey College",
+      "time": "casual",
+      "beginner": true
+    },
+    "36721": {
+      "name": "Kappa Delta Chi",
+      "time": "serious",
+      "beginner": true
+    },
+    "37131": {
+      "name": "Korean Book Club",
+      "time": "casual",
+      "beginner": true
+    },
+    "36024": {
+      "name": "Law and Medicine at Illinois",
+      "time": "casual",
+      "beginner": true
+    },
+    "37119": {
+      "name": "March of Dimes Collegiate Council",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37158": {
+      "name": "Matzahpella Illinois",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36069": {
+      "name": "Mixed Student Union",
+      "time": "casual",
+      "beginner": true
+    },
+    "37145": {
+      "name": "More Than Care at Illinois",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36509": {
+      "name": "National Association of Black Accountants",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36527": {
+      "name": "Pi Kappa Alpha",
+      "time": "serious",
+      "beginner": true
+    },
+    "37043": {
+      "name": "Service Oriented Aerial Robotics",
+      "time": "serious",
+      "beginner": true
+    },
+    "36257": {
+      "name": "Steel Bridge",
+      "time": "serious",
+      "beginner": true
+    },
+    "37123": {
+      "name": "Supersonics at Illinois",
+      "time": "serious",
+      "beginner": true
+    },
+    "37048": {
+      "name": "The Peace Project",
+      "time": "casual",
+      "beginner": true
+    },
+    "37075": {
+      "name": "Tired Brown Girls",
+      "time": "casual",
+      "beginner": true
+    },
+    "36354": {
+      "name": "United Greek Council",
+      "time": "moderate",
+      "beginner": false
+    },
+    "37050": {
+      "name": "Walking Illini",
+      "time": "casual",
+      "beginner": true
+    },
+    "36723": {
+      "name": "Women in Data Science Urbana-Champaign",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36368": {
+      "name": "weDignify-UIUC",
+      "time": "moderate",
+      "beginner": true
+    },
+    "36399": {
+      "name": "Zindaa UIUC",
+      "time": "moderate",
+      "beginner": false
+    },
+    "36179": {
+      "name": "Prime Mergers & Acquisitions",
+      "time": "moderate",
+      "beginner": true
+    },
+    "37168": {
+      "name": "Scouting Illini",
+      "time": "moderate",
+      "beginner": true
+    }
+  }
+}

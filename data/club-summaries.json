@@ -1,0 +1,129 @@
+{
+  "about": "Fuller descriptions for clubs whose OneIllinois text is too short to match well (under 110 characters), written by Claude on 2026-11-28 from web searches of each club. Every fact comes from the listed sources: the club's OneIllinois page and its own site where it has one, its national organization or the university's fraternity office for chapters, and campus news. Officer names and opinions are left out. Clubs where the search found nothing reliable keep their own text. The site shows these marked as a summary, and the quiz and Resume tab match on them.",
+  "summaries": {
+    "35514": {
+      "name": "American Institute of Chemical Engineers",
+      "summary": "The Illinois chapter of the American Institute of Chemical Engineers (AIChE) promotes excellence in chemical engineering education and practice. It runs a mentor program that pairs chemical engineering students so they can build friendships and professional skills, and it has won AIChE's national Outstanding Student Chapter Award.",
+      "sources": [
+        "https://one.illinois.edu/AmericanInstituteofChemicalEngineers/",
+        "https://chbe.illinois.edu/news/stories/students-forge-friendships-develop-professional-skills-with-the-illinois-aiche-mentor-program",
+        "https://chbe.illinois.edu/news/stories/illinois-aiche-receives-outstanding-student-chapter-award"
+      ]
+    },
+    "35523": {
+      "name": "American Society of Agricultural and Biological Engineers",
+      "summary": "The Illinois student branch of the American Society of Agricultural and Biological Engineers (ASABE) promotes engineering in food, water, fiber, energy, and the environment. It connects agricultural and biological engineering students with each other and the profession, and in 2024 it hosted the ASABE Midwest Regional Rally, bringing over 50 students from six Big Ten universities to campus.",
+      "sources": [
+        "https://one.illinois.edu/AmericanSocofAgriculturalandBiologicalEngineers/",
+        "https://aces.illinois.edu/node/2155"
+      ]
+    },
+    "35531": {
+      "name": "Illini Archery Club",
+      "summary": "Illini Archery Club offers a fun and safe place to practice archery. Members shoot every Saturday, weather permitting, at the ECIA outdoor range in Urbana.",
+      "sources": ["https://one.illinois.edu/IlliniArcheryClub/", "https://one.illinois.edu/illiniarcheryclub/home/"]
+    },
+    "35669": {
+      "name": "Delta Upsilon",
+      "summary": "Delta Upsilon is a social fraternity whose motto is \"Building Better Men.\" The Illinois chapter was chartered in 1905 and lives in a historic Tudor Revival house at 312 E. Armory Avenue in Champaign, listed on the National Register of Historic Places. Nationally, Delta Upsilon was founded in 1834 at Williams College as a non-secret fraternity.",
+      "sources": [
+        "https://fsaffairs.illinois.edu/organizations/fraternities/DeltaUpsilon",
+        "https://www.wikipedia.com/wiki/Delta_Upsilon_Fraternity_House_(Champaign,_Illinois)"
+      ]
+    },
+    "35698": {
+      "name": "Egyptian Student Association",
+      "summary": "The Egyptian Student Association is a welcoming community where Egyptian students can get a taste of home and celebrate their heritage, and where anyone can explore Egyptian culture, through programs and events rooted in Egyptian traditions and food.",
+      "sources": ["https://one.illinois.edu/EgyptianStudentAssociation/"]
+    },
+    "35729": {
+      "name": "Flying Illini Booster Club",
+      "summary": "The Flying Illini Booster Club supports Air Force ROTC Detachment 190 at Illinois. Its goal is to produce leaders for the Air Force and build better citizens, helping cadets on their way to becoming Air Force officers.",
+      "sources": ["https://one.illinois.edu/FlyingIlliniBoosterClub/", "https://publish.illinois.edu/afrotc/"]
+    },
+    "35754": {
+      "name": "Girls Next Door A Cappella",
+      "summary": "Girls Next Door is the University of Illinois' treble a cappella group, founded in 1971 as the sister group of The Other Guys. It performs all over Champaign-Urbana, often travels to perform around the Midwest, and has competed in the ICCA (International Championship of Collegiate A Cappella).",
+      "sources": [
+        "https://one.illinois.edu/GirlsNextDoor/",
+        "https://news.illinois.edu/voices-in-harmony-student-a-cappella-groups-enjoy-close-knit-community/",
+        "https://varsityvocals.com/competitors/girls-next-door-illinois"
+      ]
+    },
+    "35798": {
+      "name": "Hong Kong Student Association",
+      "summary": "The Hong Kong Student Association (HKSA) is a social and cultural organization that spreads awareness, understanding, and appreciation of Hong Kong culture and builds intercultural understanding on campus.",
+      "sources": ["https://one.illinois.edu/HongKongStudentAssociation/", "https://aacc.illinois.edu/events/asiantation/2025/aacc-orgs"]
+    },
+    "35847": {
+      "name": "Kendo and Naginata club at the University of Illinois Urbana-Champaign",
+      "summary": "The Kendo and Naginata Club promotes the Japanese martial arts of kendo and naginata and the self-improvement that comes with them. It practices twice a week at the CRCE: Thursday evenings and Saturday late mornings.",
+      "sources": ["https://one.illinois.edu/KendoandNaginataClub/"]
+    },
+    "35918": {
+      "name": "Illinois Sailing",
+      "summary": "Illinois Sailing teaches any student who wants to learn to sail, from complete beginners to experienced sailors. The club sails and races regattas at Clinton Lake, out of the Clinton Lake Sailing Association.",
+      "sources": ["https://one.illinois.edu/IllinoisSailing/", "https://scores.collegesailing.org/f21/illinois/notices/nor-sis.pdf"]
+    },
+    "35937": {
+      "name": "Illinois Underwater Hockey",
+      "summary": "Illinois Underwater Hockey plays the sport at the University of Illinois and around the world. Started in 1970, it is one of the university's oldest continuously run clubs. It practices in the ARC indoor pool, hosts an annual fall tournament, and travels to tournaments in other states.",
+      "sources": ["https://sites.google.com/view/illinoisuwh", "https://sites.google.com/view/illinoisuwh/meet-the-team"]
+    },
+    "36016": {
+      "name": "Lambda Phi Epsilon",
+      "summary": "Lambda Phi Epsilon is an Asian-interest fraternity that guides men on a lifelong discovery of authenticity and personal growth, and promotes brotherhood, leadership, and service to the community. The Illinois chapter (Chi Chapter) was chartered in 1997; the fraternity was founded in 1981 at UCLA.",
+      "sources": ["https://fsaffairs.illinois.edu/organizations/fraternities/LambdaPhiEpsilon", "https://illinoisugc.org/lambda-phi-epsilon"]
+    },
+    "36029": {
+      "name": "Lego Club at UIUC",
+      "summary": "Lego Club at UIUC is a diverse and welcoming community of LEGO fans. With around 100 members, it holds frequent events for LEGO fans.",
+      "sources": ["https://one.illinois.edu/LegoClub/"]
+    },
+    "36190": {
+      "name": "Pulse",
+      "summary": "Pulse runs ECE Pulse, an annual student-run conference in the ECE Building that has showcased electrical and computer engineering since 2012. It brings together students, alumni, faculty, and companies for tech talks, design competitions, and networking.",
+      "sources": ["https://ece.illinois.edu/academics/student-organizations", "https://ece.illinois.edu/news/2990"]
+    },
+    "36199": {
+      "name": "Reformed University Fellowship",
+      "summary": "Reformed University Fellowship (RUF) is a Christian campus ministry that grows with students in faith, community, and friendship. It meets weekly on Thursday evenings for worship, teaching, and free food.",
+      "sources": ["https://ruf.org/ministry/university-of-illinois/", "https://www.odos.illinois.edu/resources/rwa/directory/reformed-university-fellowship"]
+    },
+    "36220": {
+      "name": "Sigma Chi Fraternity",
+      "summary": "Sigma Chi is a social fraternity that fosters a brotherhood of leaders through friendship, justice, and learning. The Illinois chapter (Kappa Kappa) was chartered in 1881 and its house is at 410 E. John Street in Champaign; the fraternity was founded in 1855 at Miami University.",
+      "sources": ["https://fsaffairs.illinois.edu/organizations/fraternities/SigmaChi", "https://one.illinois.edu/SigmaChi/"]
+    },
+    "36344": {
+      "name": "Contract Bridge Illini Orange",
+      "summary": "Illini Orange is UIUC's competitive contract bridge team, a self-coached group of students and a community of card players. It competed in the 2023 Collegiate Bridge Bowl in Chicago with a travel package from the American Contract Bridge League, and welcomes new players: no experience required.",
+      "sources": ["https://dailyillini.com/?p=323674", "https://www.aol.com/finance/luke-taylor-ui-bridge-players-145200447.html"]
+    },
+    "36386": {
+      "name": "WPGU-FM 107.1",
+      "summary": "WPGU 107.1 FM is the student-run commercial radio station in Champaign-Urbana, owned by Illini Media. It broadcasts alternative rock and other programming around the clock and trains students as broadcasters and media professionals.",
+      "sources": ["https://one.illinois.edu/WPGUFM1071/", "https://en.wikipedia.org/wiki/WPGU"]
+    },
+    "36448": {
+      "name": "Chi Psi Fraternity",
+      "summary": "Chi Psi is a social fraternity that describes itself as a family of gentlemen pursuing strong brotherhood and academic greatness. The Illinois chapter (Zeta Delta) was chartered in 1912; the fraternity was founded in 1841 at Union College.",
+      "sources": ["https://fsaffairs.illinois.edu/organizations/fraternities/ChiPsi", "https://one.illinois.edu/ChiPsi/"]
+    },
+    "36544": {
+      "name": "Sigma Nu Fraternity",
+      "summary": "Sigma Nu is a social fraternity that creates an engaging social environment for men with similar values. The Illinois chapter (Gamma Mu) was chartered in 1902 as the ninth fraternity on campus and its house is at 1009 W. Pennsylvania Avenue in Urbana; the fraternity was founded in 1869 at the Virginia Military Institute.",
+      "sources": ["https://www.sigmanu.org/chapter/illinois/", "https://fsaffairs.illinois.edu/organizations/fraternities/SigmaNu"]
+    },
+    "36600": {
+      "name": "The Dressember Organization of the University of Illinois at Urbana Champaign",
+      "summary": "This campus chapter of Dressember fights human trafficking while building a supportive, engaging community. Dressember's best-known campaign asks people to wear a dress or tie every day of December to raise money and awareness for anti-trafficking work.",
+      "sources": ["https://one.illinois.edu/DressemberOrganization/", "https://will.illinois.edu/news/story/dressember-fighting-human-trafficking-with-just-one-dress"]
+    },
+    "36757": {
+      "name": "Mahjong Club at UIUC",
+      "summary": "Mahjong Club at UIUC gives students a regular time and place to play mahjong. Members can use the club's mahjong sets, get free admission to club events, and vote on club decisions.",
+      "sources": ["https://one.illinois.edu/MahjongClubatUIUC", "https://one.illinois.edu/MahjongClubatUIUC/club_signup"]
+    }
+  }
+}

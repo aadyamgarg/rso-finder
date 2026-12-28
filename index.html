@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=scout" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RSO Finder</title>
+    <script>
+      // Apply the device's light/dark setting before the page draws, so dark mode doesn't flash white.
+      document.documentElement.dataset.theme = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      try {
+        // Older versions saved the sun/moon choice, which stopped the site following the device.
+        localStorage.removeItem("rso-finder:theme");
+      } catch {
+        // Storage blocked: nothing was saved.
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

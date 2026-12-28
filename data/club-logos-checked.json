@@ -1,0 +1,64 @@
+{
+  "about": "Logos found by hand for clubs OneIllinois has no logo for, biggest clubs first: searched on the web, taken from the club's own website or its Gies Groups page, and looked at one by one to confirm each is that club's logo (not a photo, template icon, or another group's). Saved in public/club-logos/ so they can't break when the club's site changes. They win over data/club-logos.json.",
+  "checkedThrough": 50,
+  "batches": [
+    "2026-11-28: the 50 logo-less clubs with the most OneIllinois members; 11 had a logo online"
+  ],
+  "logos": {
+    "35504": {
+      "name": "American Advertising Federation at the University of Illinois",
+      "url": "/club-logos/american-advertising-federation-at-uiuc.png",
+      "source": "https://www.aafillinois.com"
+    },
+    "35508": {
+      "name": "American Chemical Society",
+      "url": "/club-logos/american-chemical-society.png",
+      "source": "https://acs.chemistry.illinois.edu/wp-content/uploads/2020/11/acs-4-logo-png-transparent.png"
+    },
+    "35514": {
+      "name": "American Institute of Chemical Engineers",
+      "url": "/club-logos/american-institute-of-chemical-engineers.png",
+      "source": "https://aiche.scs.illinois.edu/wp-content/uploads/2025/12/illinois-aiche.jpg"
+    },
+    "35516": {
+      "name": "American Marketing Association",
+      "url": "/club-logos/american-marketing-association.png",
+      "source": "https://giesgroups.illinois.edu/AMA/"
+    },
+    "35564": {
+      "name": "Bengali Students Organization (UIUC) - Abol Tabol",
+      "url": "/club-logos/bengali-students-organization-uiuc-abol-tabol.png",
+      "source": "https://sites.google.com/view/aboltaboluiuc/home"
+    },
+    "35667": {
+      "name": "Delta Sigma Pi Business Fraternity",
+      "url": "/club-logos/delta-sigma-pi-business-fraternity.png",
+      "source": "https://giesgroups.illinois.edu/club_signup"
+    },
+    "35690": {
+      "name": "Eco Illini Supermileage",
+      "url": "/club-logos/eco-illini-supermileage.png",
+      "source": "https://ecoillini.mechse.illinois.edu/wp-content/uploads/2026/06/cropped-EcoIllini_Logo_No_Background_-2.png"
+    },
+    "35712": {
+      "name": "Equity Research Association",
+      "url": "/club-logos/equity-research-association.png",
+      "source": "https://giesgroups.illinois.edu/club_signup"
+    },
+    "36138": {
+      "name": "Phi Chi Theta Professional Business Fraternity",
+      "url": "/club-logos/phi-chi-theta-professional-business-fraternity.png",
+      "source": "https://giesgroups.illinois.edu/club_signup"
+    },
+    "36288": {
+      "name": "TAMID Group at Illinois",
+      "url": "/club-logos/tamid-group-at-illinois.png",
+      "source": "https://giesgroups.illinois.edu/club_signup"
+    },
+    "36350": {
+      "name": "Undergraduate Psychology Association",
+      "url": "/club-logos/undergraduate-psychology-association.png",
+      "source": "https://sites.google.com/illinois.edu/upa-uiuc/home"
+    }
+  }
+}

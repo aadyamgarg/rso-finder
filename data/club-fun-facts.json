@@ -1,0 +1,81 @@
+{
+  "about": "Fun facts for the biggest clubs (by OneIllinois members) that didn't have one, researched by Claude on 2026-11-28. Each is true, specific to the UIUC club, and backed by the linked source; clubs where nothing specific and interesting turned up are left without one. The 20 hand-checked clubs keep their own facts from src/data/rsos.ts.",
+  "checkedThrough": 30,
+  "facts": {
+    "35514": {
+      "name": "American Institute of Chemical Engineers",
+      "fact": "The Illinois chapter has won AIChE's national Outstanding Student Chapter Award, three years in a row as of 2015.",
+      "source": "https://chbe.illinois.edu/news/stories/illinois-aiche-receives-outstanding-student-chapter-award"
+    },
+    "35605": {
+      "name": "Cheese Club At UIUC",
+      "fact": "With about 1,500 members, Cheese Club is one of the biggest clubs on campus, and its meetings include cheese tastings and even cheese-making sessions.",
+      "source": "https://dailyillini.com/?p=341904"
+    },
+    "35672": {
+      "name": "Design Build Fly",
+      "fact": "In one year, Illinois teams took both 1st and 3rd place in AIAA's international Design/Build/Fly competition, with two very different airplane designs.",
+      "source": "https://aerospace.illinois.edu/news/69439"
+    },
+    "35707": {
+      "name": "Engineers Without Borders, UIUC Chapter",
+      "fact": "The chapter started in 2003, just a year after the national Engineers Without Borders was founded, and has completed projects across Asia, Africa, and Central America.",
+      "source": "https://dailyillini.com/life_and_culture-stories/profiles/rso-profiles/2025/10/26/engineers-without-borders-fuels-international-change"
+    },
+    "35860": {
+      "name": "Illini Student Athletic Board",
+      "fact": "Its Orange Krush basketball student section started in 1975 with 100 students, and Sports Illustrated ranked it the second-best student section in the country in 2006.",
+      "source": "https://en.wikipedia.org/wiki/Orange_Krush"
+    },
+    "35953": {
+      "name": "Institute of Electrical and Electronics Engineers",
+      "fact": "Illinois's IEEE branch is the second-largest IEEE student branch in the nation, with more than 900 members.",
+      "source": "https://ieee.illinois.edu/"
+    },
+    "36031": {
+      "name": "Letters of Love UIUC",
+      "fact": "Every card members make goes to Letters of Love Global, which delivers them to children's hospitals around the world.",
+      "source": "https://dailyillini.com/life_and_culture-stories/profiles/rso-profiles/2026/03/07/letters-of-love-hospital-cards"
+    },
+    "36254": {
+      "name": "Squirrel and Bird Watching Club",
+      "fact": "Members go on bird walks with the Champaign County Audubon Society.",
+      "source": "https://dailyillini.com/life_and_culture-stories/profiles/rso-profiles/2025/11/23/the-squirrel-and-bird-watching-club-connects-people-through-local-wildlife"
+    },
+    "36334": {
+      "name": "Track and Field Club",
+      "fact": "Illinois club runners host the Illinois Club Relays at the Armory, billed as the largest and most competitive club-run track meet in the country, with over 700 athletes.",
+      "source": "https://il.milesplit.com/articles/276290"
+    },
+    "36351": {
+      "name": "UNICEF at UIUC",
+      "fact": "The club raises money for children worldwide by volunteering at college football games and through an annual gala with speeches, a silent auction of local artists' work, and a dance.",
+      "source": "https://dailyillini.com/life_and_culture-stories/2017/10/02/unicef-assists-children-across-globe-campus-initiative-program/"
+    },
+    "36367": {
+      "name": "Volunteer Illini Projects",
+      "fact": "Volunteer Illini Projects started in 1963 and now runs 13 different service projects, from hunger and homelessness to arts outreach.",
+      "source": "https://dailyillini.com/life_and_culture-stories/profiles/rso-profiles/2025/12/01/volunteer-illini-projects"
+    },
+    "36549": {
+      "name": "Society for Industrial and Applied Mathematics",
+      "fact": "Founded in 2006, the chapter brings together students where math, computing, engineering, and science meet, and joining SIAM is free for UIUC students.",
+      "source": "https://siam.cs.illinois.edu/about/"
+    },
+    "36732": {
+      "name": "Illini Run Club",
+      "fact": "Every Sunday at 10 a.m., the club meets on the Main Quad for a social, non-competitive run.",
+      "source": "https://will.illinois.edu/studentnewsroom/story/having-trouble-fighting-the-sunday-scaries-illini-run-club-can-help"
+    },
+    "36820": {
+      "name": "Electric Propulsion Initiative",
+      "fact": "The team's goal is to build the first student-built electric propulsion thruster at Illinois, the kind of engine spacecraft use to move in space.",
+      "source": "https://one.illinois.edu/electricpropulsioninitiative/"
+    },
+    "36830": {
+      "name": "Exploration Robotics at University of Illinois",
+      "fact": "The team takes on the University Rover Challenge, where student teams build rovers meant to help the first explorers on Mars.",
+      "source": "https://one.illinois.edu/explorationrobotics/"
+    }
+  }
+}

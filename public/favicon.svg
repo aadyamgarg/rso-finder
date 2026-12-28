@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="24 13 72 72">
+  <!-- Scout's face (see src/components/Mascot.tsx), with thicker lines so it reads at tab size -->
+  <g fill="#ffffff" stroke="#4a3f36" stroke-width="3" stroke-linejoin="round">
+    <path d="M37 38 Q32 22 41 17 Q50 22 51 33 Z" />
+    <path d="M83 38 Q88 22 79 17 Q70 22 69 33 Z" />
+  </g>
+  <path fill="#f7b3c2" d="M40.5 33 Q38.5 25 42.5 22 Q47 26 47 32 Z" />
+  <path fill="#f7b3c2" d="M79.5 33 Q81.5 25 77.5 22 Q73 26 73 32 Z" />
+  <ellipse cx="60" cy="56" rx="30" ry="27" fill="#ffffff" stroke="#4a3f36" stroke-width="3" />
+  <ellipse cx="40" cy="65" rx="6" ry="4" fill="#f7b3c2" opacity="0.75" />
+  <ellipse cx="80" cy="65" rx="6" ry="4" fill="#f7b3c2" opacity="0.75" />
+  <g fill="#4a3f36">
+    <ellipse cx="48" cy="56" rx="6.2" ry="7.2" />
+    <ellipse cx="72" cy="56" rx="6.2" ry="7.2" />
+    <ellipse cx="60" cy="63" rx="2.8" ry="2.1" />
+  </g>
+  <circle cx="50.2" cy="53.3" r="2.3" fill="#ffffff" />
+  <circle cx="74.2" cy="53.3" r="2.3" fill="#ffffff" />
+  <path d="M55 67 Q57.5 70 60 67 Q62.5 70 65 67" fill="none" stroke="#4a3f36" stroke-width="2.4" stroke-linecap="round" />
+</svg>
